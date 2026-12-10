@@ -80,19 +80,6 @@
       }
     },
     "consells": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Què cal portar i altres consells per a les famílies. Si és buida, no surt l'apartat." },
-    "historia": {
-      "type": "array",
-      "description": "Edicions anteriors, de la més recent a la més antiga.",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["any", "text"],
-        "properties": {
-          "any": { "type": "integer", "minimum": 2000 },
-          "text": { "type": "string", "minLength": 1 }
-        }
-      }
-    },
     "mesGrans": {
       "type": "array",
       "description": "Enllaços a les curses dels més grans (web de la cursa).",

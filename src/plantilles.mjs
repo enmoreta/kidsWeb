@@ -177,25 +177,6 @@ export function inici(k, voltes = []) {
   }
 
   ${
-    k.historia?.length
-      ? `<section>
-    ${titolSeccio("historia", "🏅", "Edicions anteriors")}
-    <div class="mt-6 grid gap-4 sm:grid-cols-2">
-      ${[...k.historia]
-        .sort((a, b) => b.any - a.any)
-        .map(
-          (h, i) => `<div class="flex gap-4 rounded-3xl border-2 p-5 ${colors[i % colors.length]}">
-        <span class="font-display text-3xl font-extrabold text-gerd-500">${esc(h.any)}</span>
-        <p class="text-lg text-verdera-800">${esc(h.text)}</p>
-      </div>`
-        )
-        .join("\n      ")}
-    </div>
-  </section>`
-      : ""
-  }
-
-  ${
     k.mesGrans?.length
       ? `<section>
     ${titolSeccio("mes-grans", "⛰️", "I quan siguis més gran…")}
@@ -263,7 +244,6 @@ ${capInicial}<link rel="stylesheet" href="css/site.css">
       ${k.categories?.length ? enllac(`${inici}#categories`, "Categories", "sm:block") : ""}
       ${k.recorreguts?.length ? `<a href="recorreguts.html" class="rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60${esInici ? "" : " bg-white/70"}">Recorreguts</a>` : ""}
       ${k.coordenades ? enllac(`${inici}#on-es`, "On és", "md:block") : ""}
-      ${k.historia?.length ? enllac(`${inici}#historia`, "Edicions", "lg:block") : ""}
       ${k.inscripcions ? `<a href="${esc(k.inscripcions)}" class="rounded-full bg-gerd-500 px-4 py-2 text-white hover:bg-gerd-600">Inscripcions</a>` : ""}
     </nav>
   </div>

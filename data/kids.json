@@ -55,12 +55,6 @@
     { "nom": "Volta petita", "categories": "Sub-6", "gpx": "rutes/volta-petita.gpx", "desnivell": 1, "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-emporda-volta-petita-249134810" }
   ],
   "consells": [],
-  "historia": [
-    { "any": 2026, "text": "Balcó Escolar: uns 40 nens i nenes." },
-    { "any": 2025, "text": "Tercera edició de la Mini Balcó: unes 50 nenes i nens, a l'entorn de Can Cusí." },
-    { "any": 2024, "text": "Segona edició de la Mini Balcó: 90 nenes i nens." },
-    { "any": 2023, "text": "Primera edició de la Mini Balcó: unes 60 nenes i nens, i més de 200 persones al voltant de la cursa." }
-  ],
   "mesGrans": [
     { "nom": "Mini", "text": "Per al jovent de 12 a 17 anys: 7 km i 450 m de desnivell, el diumenge.", "url": "https://enmoreta.github.io/raceWeb/mini.html" },
     { "nom": "Trail, Exprés i Marxa", "text": "Les curses dels grans, el diumenge a la Font Mallola.", "url": "https://enmoreta.github.io/raceWeb/" }

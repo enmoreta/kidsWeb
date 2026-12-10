@@ -6,7 +6,7 @@ Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 
 
 | Fitxer | Contingut |
 | --- | --- |
-| `data/kids.json` | Tota la informació: data, hora, lloc, enllaços, horari, categories, consells, edicions anteriors i enllaços a les curses dels grans |
+| `data/kids.json` | Tota la informació: data, hora, lloc, enllaços, horari, categories, consells i enllaços a les curses dels grans |
 | `esquemes/kids.schema.json` | Esquema de `kids.json`: l'editor suggereix els camps i marca els errors |
 | `data/rutes/` | Els GPX de les voltes, tal com es baixen de Wikiloc. També es publiquen, perquè es puguin baixar |
 | `src/plantilles.mjs` | L'HTML de les pàgines: l'inici i la dels recorreguts |
@@ -55,5 +55,5 @@ Després cal canviar els enllaços a les altres webs pels del domini: el peu de 
 - **Consells per a les famílies**: no n'hi ha dades. No s'ha inventat res.
 - **Lloc**: les dades de la cursa diuen «Mas Cusí» i el resum d'activitats, «Can Cusí». Cal triar-ne un.
 - **Mapa**: les `coordenades` (42.309269, 3.153048) són el punt de sortida de les rutes de Wikiloc, a Bellavista (Camí de Can Muní). Cal confirmar que és el lloc de trobada. Si no ho és, copia les bones de Google Maps (botó dret sobre el lloc).
-- **Noms**: a la web de la cursa, «Mini» és la cursa de 12 a 17 anys, però del 2023 al 2025 «Mini Balcó» era la cursa infantil. A «Edicions anteriors» es manté el nom que tenia cada any.
+- **Noms**: a la web de la cursa, «Mini» és la cursa de 12 a 17 anys, però del 2023 al 2025 «Mini Balcó» era la cursa infantil.
 - **Menors**: res de classificacions amb noms. Les fotos, només amb consentiment i millor de grup o d'esquena.
