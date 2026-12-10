@@ -50,6 +50,7 @@ Després cal canviar els enllaços a les altres webs pels del domini: el peu de 
 - **Web del Consell** (`webConsell`): no l'he trobada. Quan hi sigui, surt una targeta «Categories, recorreguts i inscripcions».
 - **Categories**: ja hi són les cinc (Sub-14 a Sub-6), amb el recorregut i la ruta de Wikiloc. Falten les edats o anys de naixement (`edats`) i l'hora de sortida de cada categoria (`hora`).
 - **Consells per a les famílies**: no n'hi ha dades. No s'ha inventat res.
-- **Lloc**: les dades de la cursa diuen «Mas Cusí» i el resum d'activitats, «Can Cusí». Cal triar-ne un, i posar l'enllaç del mapa.
+- **Lloc**: les dades de la cursa diuen «Mas Cusí» i el resum d'activitats, «Can Cusí». Cal triar-ne un.
+- **Mapa**: les `coordenades` (42.309269, 3.153048) són el punt de sortida de les rutes de Wikiloc, a Bellavista (Camí de Can Muní). Cal confirmar que és el lloc de trobada. Si no ho és, copia les bones de Google Maps (botó dret sobre el lloc).
 - **Noms**: a la web de la cursa, «Mini» és la cursa de 12 a 17 anys, però del 2023 al 2025 «Mini Balcó» era la cursa infantil. A «Edicions anteriors» es manté el nom que tenia cada any.
 - **Menors**: res de classificacions amb noms. Les fotos, només amb consentiment i millor de grup o d'esquena.

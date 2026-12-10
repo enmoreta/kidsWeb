@@ -19,6 +19,7 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(kids.dia ?? "") || Number.isNaN(new Date(`${kids
 if (!hora(kids.hora)) errors.push(`l'hora «${kids.hora}» és incorrecta (ha de ser HH:MM)`);
 if (!kids.lloc) errors.push("falta el lloc");
 for (const camp of ["mapa", "inscripcions", "webConsell"]) if (!enllac(kids[camp])) errors.push(`${camp}: l'enllaç ha de començar per https://`);
+if (kids.coordenades && !(Math.abs(kids.coordenades.lat) <= 90 && Math.abs(kids.coordenades.lon) <= 180)) errors.push("coordenades: cal lat i lon (números, per exemple 42.309269 i 3.153048)");
 for (const h of kids.horari ?? []) if (!hora(h.hora) || !h.text) errors.push(`horari: cada línia necessita hora (HH:MM) i text («${h.text ?? ""}»)`);
 for (const c of kids.categories ?? []) {
   if (!c.nom || (c.hora && !hora(c.hora))) errors.push(`categories: «${c.nom ?? ""}» necessita nom i, si en té, l'hora en format HH:MM`);

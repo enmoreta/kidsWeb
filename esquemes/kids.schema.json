@@ -17,7 +17,17 @@
     "hora": { "$ref": "#/definitions/hora", "description": "Hora de començament." },
     "lloc": { "type": "string", "minLength": 1, "description": "On es fan, per exemple «Mas Cusí»." },
     "poble": { "type": "string", "description": "Poble, per exemple «Palau-saverdera»." },
-    "mapa": { "oneOf": [{ "$ref": "#/definitions/url" }, { "type": "null" }], "description": "Enllaç a Google Maps del lloc. Si és null, no surt el botó «Com arribar-hi»." },
+    "mapa": { "oneOf": [{ "$ref": "#/definitions/url" }, { "type": "null" }], "description": "Enllaç a Google Maps del lloc. Si és null i hi ha coordenades, el botó «Com arribar-hi» fa servir les coordenades." },
+    "coordenades": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lat", "lon"],
+      "description": "On es fan les curses: surt un mapa a la pàgina. Es poden copiar de Google Maps (botó dret sobre el lloc).",
+      "properties": {
+        "lat": { "type": "number", "minimum": -90, "maximum": 90, "description": "Latitud, per exemple 42.309269." },
+        "lon": { "type": "number", "minimum": -180, "maximum": 180, "description": "Longitud, per exemple 3.153048." }
+      }
+    },
     "inscripcions": { "oneOf": [{ "$ref": "#/definitions/url" }, { "type": "null" }], "description": "Enllaç a les inscripcions. Si és null, surt «Inscripcions aviat»." },
     "webConsell": { "oneOf": [{ "$ref": "#/definitions/url" }, { "type": "null" }], "description": "Web del circuit del Consell Esportiu de l'Alt Empordà (categories, recorreguts). Si és null, no surt l'enllaç." },
     "presentacio": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Paràgrafs de «Com funciona»." },

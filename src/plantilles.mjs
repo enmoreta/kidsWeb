@@ -28,6 +28,13 @@ export function inici(k) {
   const titol = `${k.nom} ${k.dia.slice(0, 4)}`;
   const descripcio = `${k.lema ? k.lema + ". " : ""}${diaSetmana} ${diaMes} a les ${k.hora}, ${k.lloc}${k.poble ? ` (${k.poble})` : ""}.`;
 
+  // Mapa: l'enllaç de Google Maps si n'hi ha; si no, un fet a partir de les coordenades
+  const c = k.coordenades;
+  const enllacMapa = k.mapa ?? (c ? `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lon}` : null);
+  const mapaIncrustat = c
+    ? `https://www.openstreetmap.org/export/embed.html?bbox=${c.lon - 0.006},${c.lat - 0.003},${c.lon + 0.006},${c.lat + 0.003}&layer=mapnik&marker=${c.lat},${c.lon}`
+    : null;
+
   const boto = (href, text, estil) => `<a href="${esc(href)}" class="inline-flex items-center gap-2 rounded-full px-6 py-3 text-lg font-bold shadow-md transition hover:-translate-y-0.5 ${estil}">${text}</a>`;
   const botoInscripcions = k.inscripcions
     ? boto(k.inscripcions, "✏️ Inscripcions", "bg-gerd-500 text-white hover:bg-gerd-600")
@@ -53,7 +60,7 @@ export function inici(k) {
     <p id="compte" data-dia="${esc(k.dia)}" class="mt-5 font-display text-2xl font-extrabold text-gerd-600" hidden></p>
     <div class="mt-6 flex flex-wrap justify-center gap-3">
       ${botoInscripcions}
-      ${k.mapa ? boto(k.mapa, "🗺️ Com arribar-hi", "bg-mar-600 text-white hover:bg-mar-700") : ""}
+      ${enllacMapa ? boto(enllacMapa, "🗺️ Com arribar-hi", "bg-mar-600 text-white hover:bg-mar-700") : ""}
     </div>
   </div>
   ${muntanyes}
@@ -113,6 +120,21 @@ export function inici(k) {
       </div>`
         )
         .join("\n      ")}
+    </div>
+  </section>`
+      : ""
+  }
+
+  ${
+    mapaIncrustat
+      ? `<section>
+    ${titolSeccio("on-es", "📍", "On és")}
+    <p class="mt-4 text-lg text-verdera-800">${esc(k.lloc)}${k.poble ? `, ${esc(k.poble)}` : ""}.</p>
+    <div class="mt-6 overflow-hidden rounded-3xl border-4 border-mar-200 shadow-md">
+      <iframe src="${esc(mapaIncrustat)}" title="Mapa: ${esc(k.lloc)}" class="block h-80 w-full sm:h-96" loading="lazy"></iframe>
+    </div>
+    <div class="mt-4 flex flex-wrap gap-3">
+      ${boto(enllacMapa, "🗺️ Obre-ho a Google Maps", "bg-mar-600 text-white hover:bg-mar-700")}
     </div>
   </section>`
       : ""
@@ -206,6 +228,7 @@ export function inici(k) {
     <nav class="ml-auto flex items-center gap-1 text-sm font-bold" aria-label="Principal">
       ${k.horari?.length ? `<a href="#horari" class="hidden rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60 sm:block">Horari</a>` : ""}
       ${k.categories?.length ? `<a href="#categories" class="hidden rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60 sm:block">Categories</a>` : ""}
+      ${mapaIncrustat ? `<a href="#on-es" class="hidden rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60 sm:block">On és</a>` : ""}
       ${k.historia?.length ? `<a href="#historia" class="hidden rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60 md:block">Edicions</a>` : ""}
       ${k.inscripcions ? `<a href="${esc(k.inscripcions)}" class="rounded-full bg-gerd-500 px-4 py-2 text-white hover:bg-gerd-600">Inscripcions</a>` : ""}
     </nav>
