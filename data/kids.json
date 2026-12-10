@@ -49,6 +49,11 @@
     },
     { "nom": "Sub-6", "recorregut": "Volta petita", "distancia": "0,18 km", "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-emporda-volta-petita-249134810" }
   ],
+  "recorreguts": [
+    { "nom": "Volta llarga", "categories": "Sub-14 i Sub-12", "gpx": "rutes/volta-llarga.gpx", "desnivell": 131, "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-de-lemporda-volta-llarga-249134934" },
+    { "nom": "Volta mitjana", "categories": "Sub-10 (dues voltes) i Sub-8 (una volta)", "gpx": "rutes/volta-mitjana.gpx", "desnivell": 22, "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-de-lemporda-volta-mitjana-249134862" },
+    { "nom": "Volta petita", "categories": "Sub-6", "gpx": "rutes/volta-petita.gpx", "desnivell": 1, "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-emporda-volta-petita-249134810" }
+  ],
   "consells": [],
   "historia": [
     { "any": 2026, "text": "Balcó Escolar: uns 40 nens i nenes." },

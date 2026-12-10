@@ -1,9 +1,11 @@
-// Genera dist/: copia public/, llegeix data/kids.json i escriu index.html.
+// Genera dist/: copia public/, llegeix data/kids.json (i els GPX de data/rutes/) i escriu index.html i recorreguts.html.
 // El CSS el compila després Tailwind (vegeu package.json).
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { inici } from "./plantilles.mjs";
+import { existsSync } from "node:fs";
+import { inici, recorreguts } from "./plantilles.mjs";
+import { llegirGpx, analitzar } from "./rutes.mjs";
 
 const arrel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(arrel, "dist");
@@ -25,6 +27,15 @@ for (const c of kids.categories ?? []) {
   if (!c.nom || (c.hora && !hora(c.hora))) errors.push(`categories: «${c.nom ?? ""}» necessita nom i, si en té, l'hora en format HH:MM`);
   if (!enllac(c.ruta)) errors.push(`categories: «${c.nom ?? ""}»: l'enllaç de la ruta ha de començar per https://`);
 }
+const voltes = [];
+for (const r of kids.recorreguts ?? []) {
+  const fitxer = path.join(arrel, "data", r.gpx ?? "");
+  if (!r.nom || !/^rutes\/[^/]+\.gpx$/.test(r.gpx ?? "") || !existsSync(fitxer)) { errors.push(`recorreguts: «${r.nom ?? ""}» necessita nom i un GPX que existeixi a data/rutes/ («${r.gpx ?? ""}»)`); continue; }
+  const dades = analitzar(llegirGpx(await readFile(fitxer, "utf8")));
+  if (dades.traçat.length < 2) { errors.push(`recorreguts: el GPX «${r.gpx}» no té cap traçat`); continue; }
+  if (r.ruta && !enllac(r.ruta)) errors.push(`recorreguts: «${r.nom}»: l'enllaç de Wikiloc ha de començar per https://`);
+  voltes.push({ ...r, ...dades, pujada: r.desnivell ?? dades.pujada });
+}
 for (const g of kids.mesGrans ?? []) if (!g.nom || !enllac(g.url) || !g.url) errors.push(`mesGrans: «${g.nom ?? ""}» necessita nom i un enllaç https://`);
 if (errors.length) {
   console.error("No s'ha generat la web. Errors a data/kids.json:\n- " + errors.join("\n- "));
@@ -34,8 +45,11 @@ if (errors.length) {
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist, { recursive: true });
 await cp(path.join(arrel, "public"), dist, { recursive: true });
+// Els GPX també es publiquen, perquè les famílies els puguin baixar
+if (voltes.length) await cp(path.join(arrel, "data", "rutes"), path.join(dist, "rutes"), { recursive: true });
 
 // Els enllaços a altres webs s'obren en una pestanya nova
 const pestanyaNova = (html) => html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
-await writeFile(path.join(dist, "index.html"), pestanyaNova(inici(kids)), "utf8");
-console.log("Generada la pàgina a dist/index.html");
+await writeFile(path.join(dist, "index.html"), pestanyaNova(inici(kids, voltes)), "utf8");
+if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanyaNova(recorreguts(kids, voltes)), "utf8");
+console.log(`Generades les pàgines a dist/ (${voltes.length ? "inici i recorreguts" : "inici"})`);

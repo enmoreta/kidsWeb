@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="Wikiloc - https://www.wikiloc.com" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Wikiloc - Infantil Balcó Empordà: volta petita</name>
+    <author>
+      <name>Associació Excursionista Balcó de l'Empordà</name>
+      <link href="https://www.wikiloc.com/wikiloc/user.do?id=7800921">
+        <text>Associació Excursionista Balcó de l'Empordà on Wikiloc</text>
+      </link>
+    </author>
+    <link href="https://www.wikiloc.com/trail-running-trails/infantil-balco-emporda-volta-petita-249134810">
+      <text>Infantil Balcó Empordà: volta petita on Wikiloc</text>
+    </link>
+    <time>2023-07-29T13:01:40Z</time>
+  </metadata>
+  <trk>
+    <name>Infantil Balcó Empordà: volta petita - Wikiloc</name>
+    <cmt>Sortida des de Mas Cusí...</cmt>
+    <desc>Sortida des de Mas Cusí...</desc>
+    <trkseg>
+      <trkpt lat="42.309269" lon="3.153048">
+        <ele>128.136</ele>
+        <time>2023-07-29T12:56:25.375Z</time>
+      </trkpt>
+      <trkpt lat="42.309218" lon="3.153068">
+        <ele>127.717</ele>
+        <time>2023-07-29T12:56:20Z</time>
+      </trkpt>
+      <trkpt lat="42.309162" lon="3.152914">
+        <ele>126.518</ele>
+        <time>2023-07-29T12:56:40Z</time>
+      </trkpt>
+      <trkpt lat="42.309181" lon="3.152811">
+        <ele>126.309</ele>
+        <time>2023-07-29T12:57:00Z</time>
+      </trkpt>
+      <trkpt lat="42.309160" lon="3.152663">
+        <ele>125.955</ele>
+        <time>2023-07-29T12:57:20Z</time>
+      </trkpt>
+      <trkpt lat="42.309131" lon="3.152521">
+        <ele>125.537</ele>
+        <time>2023-07-29T12:57:40Z</time>
+      </trkpt>
+      <trkpt lat="42.309119" lon="3.152436">
+        <ele>125.122</ele>
+        <time>2023-07-29T12:58:00Z</time>
+      </trkpt>
+      <trkpt lat="42.309153" lon="3.152381">
+        <ele>125.424</ele>
+        <time>2023-07-29T12:58:20Z</time>
+      </trkpt>
+      <trkpt lat="42.309252" lon="3.152320">
+        <ele>126.176</ele>
+        <time>2023-07-29T12:58:40Z</time>
+      </trkpt>
+      <trkpt lat="42.309407" lon="3.152467">
+        <ele>128.477</ele>
+        <time>2023-07-29T12:59:00Z</time>
+      </trkpt>
+      <trkpt lat="42.309502" lon="3.152583">
+        <ele>129.961</ele>
+        <time>2023-07-29T12:59:20Z</time>
+      </trkpt>
+      <trkpt lat="42.309564" lon="3.152727">
+        <ele>131.754</ele>
+        <time>2023-07-29T12:59:40Z</time>
+      </trkpt>
+      <trkpt lat="42.309581" lon="3.152795">
+        <ele>132.493</ele>
+        <time>2023-07-29T13:00:00Z</time>
+      </trkpt>
+      <trkpt lat="42.309533" lon="3.152867">
+        <ele>131.577</ele>
+        <time>2023-07-29T13:00:20Z</time>
+      </trkpt>
+      <trkpt lat="42.309476" lon="3.152928">
+        <ele>130.561</ele>
+        <time>2026-12-10T19:15:35.153235729Z</time>
+      </trkpt>
+      <trkpt lat="42.309428" lon="3.152922">
+        <ele>129.827</ele>
+        <time>2023-07-29T13:00:40Z</time>
+      </trkpt>
+      <trkpt lat="42.309391" lon="3.152931">
+        <ele>129.309</ele>
+        <time>2023-07-29T13:01:00Z</time>
+      </trkpt>
+      <trkpt lat="42.309327" lon="3.152972">
+        <ele>128.689</ele>
+        <time>2023-07-29T13:01:20Z</time>
+      </trkpt>
+      <trkpt lat="42.309274" lon="3.153039">
+        <ele>128.181</ele>
+        <time>2023-07-29T13:01:40Z</time>
+      </trkpt>
+    </trkseg>
+  </trk></gpx>

@@ -62,6 +62,23 @@
         }
       }
     },
+    "recorreguts": {
+      "type": "array",
+      "description": "Les voltes, amb el seu GPX: surten a la pàgina «Recorreguts» amb el mapa i el perfil. Si és buida, la pàgina no es fa.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["nom", "gpx"],
+        "properties": {
+          "nom": { "type": "string", "minLength": 1, "description": "Per exemple «Volta llarga»." },
+          "categories": { "type": "string", "description": "Qui la fa, per exemple «Sub-14 i Sub-12»." },
+          "text": { "type": "string", "description": "Opcional: una explicació curta de la volta." },
+          "gpx": { "type": "string", "pattern": "^rutes/[^/]+\\.gpx$", "description": "El fitxer GPX de la volta, dins de data/rutes/ (per exemple rutes/volta-llarga.gpx). Es pot baixar de Wikiloc." },
+          "desnivell": { "type": "number", "minimum": 0, "description": "Opcional: desnivell positiu en metres (el de Wikiloc). Si no hi és, es calcula del GPX, però surt una mica més alt." },
+          "ruta": { "type": "string", "pattern": "^https://", "description": "Opcional: enllaç a la ruta a Wikiloc." }
+        }
+      }
+    },
     "consells": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Què cal portar i altres consells per a les famílies. Si és buida, no surt l'apartat." },
     "historia": {
       "type": "array",

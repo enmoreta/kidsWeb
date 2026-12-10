@@ -8,8 +8,10 @@ Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 
 | --- | --- |
 | `data/kids.json` | Tota la informació: data, hora, lloc, enllaços, horari, categories, consells, edicions anteriors i enllaços a les curses dels grans |
 | `esquemes/kids.schema.json` | Esquema de `kids.json`: l'editor suggereix els camps i marca els errors |
-| `src/plantilles.mjs` | L'HTML de la pàgina |
-| `src/build.mjs` | Comprova les dades i genera `dist/index.html` |
+| `data/rutes/` | Els GPX de les voltes, tal com es baixen de Wikiloc. També es publiquen, perquè es puguin baixar |
+| `src/plantilles.mjs` | L'HTML de les pàgines: l'inici i la dels recorreguts |
+| `src/rutes.mjs` | Llegeix els GPX: distància, desnivell i perfil |
+| `src/build.mjs` | Comprova les dades i genera `dist/index.html` i `dist/recorreguts.html` |
 | `src/input.css` | Tailwind amb els colors `sol` (groc), `mar` (turquesa), `gerd` (corall) i el verd `verdera` de la cursa |
 | `public/img/` | Logo de la cursa i de l'associació |
 
@@ -17,7 +19,8 @@ Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 
 
 El més fàcil és amb l'editor local (`C:\Codi\EditorExcursions`), botó **Kids**. Desa, prem **Comprovar la web** i publica-ho amb **Publicar**.
 
-- Les llistes buides (`categories`, `consells`) no surten a la web. Quan les ompliu, apareixen soles, i també al menú.
+- `recorreguts` són les voltes de la pàgina «Recorreguts»: mapa (OpenStreetMap, enquadrat a la volta), perfil i botó per baixar el GPX. Per canviar o afegir una volta, baixa el GPX de Wikiloc, desa'l a `data/rutes/` i posa'n el nom a `gpx` (per exemple `rutes/volta-llarga.gpx`). La distància i el perfil surten del GPX. El desnivell posa-l'hi a mà (`desnivell`, el que diu Wikiloc): calculat del GPX surt més alt.
+- Les llistes buides (`categories`, `recorreguts`, `consells`) no surten a la web. Quan les ompliu, apareixen soles, i també al menú.
 - Si `inscripcions` és `null`, surt «Inscripcions aviat». Si `mapa` és `null`, no surt «Com arribar-hi».
 - El compte enrere («Falten N dies!») el calcula el navegador. Quan passa el dia, diu que aviat s'anunciarà la propera edició.
 
