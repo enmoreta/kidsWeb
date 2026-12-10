@@ -1,0 +1,62 @@
+{
+  "$schema": "../esquemes/kids.schema.json",
+  "nom": "Balcó de l'Empordà Kids",
+  "lema": "Les curses de muntanya dels més petits",
+  "dia": "2027-02-20",
+  "hora": "10:00",
+  "lloc": "Mas Cusí",
+  "poble": "Palau-saverdera",
+  "mapa": null,
+  "inscripcions": null,
+  "webConsell": null,
+  "presentacio": [
+    "Les curses infantils formen part del circuit de curses de muntanya infantils del Consell Esportiu de l'Alt Empordà.",
+    "Es fan al Mas Cusí, el dissabte abans de la cursa gran, i l'entrega de premis és a les 12:00."
+  ],
+  "horari": [
+    { "hora": "10:00", "text": "Curses infantils" },
+    { "hora": "12:00", "text": "Entrega de premis" }
+  ],
+  "categories": [
+    {
+      "nom": "Sub-14",
+      "recorregut": "Volta llarga",
+      "distancia": "3,65 km",
+      "desnivell": "+131 m",
+      "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-de-lemporda-volta-llarga-249134934"
+    },
+    {
+      "nom": "Sub-12",
+      "recorregut": "Volta llarga",
+      "distancia": "3,65 km",
+      "desnivell": "+131 m",
+      "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-de-lemporda-volta-llarga-249134934"
+    },
+    {
+      "nom": "Sub-10",
+      "recorregut": "Dues voltes a la volta mitjana",
+      "distancia": "1,74 km",
+      "desnivell": "+44 m",
+      "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-de-lemporda-volta-mitjana-249134862"
+    },
+    {
+      "nom": "Sub-8",
+      "recorregut": "Una volta a la volta mitjana",
+      "distancia": "0,87 km",
+      "desnivell": "+22 m",
+      "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-de-lemporda-volta-mitjana-249134862"
+    },
+    { "nom": "Sub-6", "recorregut": "Volta petita", "distancia": "0,18 km", "ruta": "https://ca.wikiloc.com/rutes-cursa-de-muntanya/infantil-balco-emporda-volta-petita-249134810" }
+  ],
+  "consells": [],
+  "historia": [
+    { "any": 2026, "text": "Balcó Escolar: uns 40 nens i nenes." },
+    { "any": 2025, "text": "Tercera edició de la Mini Balcó: unes 50 nenes i nens, a l'entorn de Can Cusí." },
+    { "any": 2024, "text": "Segona edició de la Mini Balcó: 90 nenes i nens." },
+    { "any": 2023, "text": "Primera edició de la Mini Balcó: unes 60 nenes i nens, i més de 200 persones al voltant de la cursa." }
+  ],
+  "mesGrans": [
+    { "nom": "Mini", "text": "Per al jovent de 12 a 17 anys: 7 km i 450 m de desnivell, el diumenge.", "url": "https://enmoreta.github.io/raceWeb/mini.html" },
+    { "nom": "Trail, Exprés i Marxa", "text": "Les curses dels grans, el diumenge a la Font Mallola.", "url": "https://enmoreta.github.io/raceWeb/" }
+  ]
+}

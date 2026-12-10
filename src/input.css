@@ -1,0 +1,46 @@
+/* Estils de la web de les curses infantils: Tailwind 4 amb colors més vius.
+   El verd de Verdera es manté per al text, perquè es vegi que és de la mateixa família que la cursa. */
+@import "tailwindcss" source(none);
+@source "./";
+
+@theme {
+  /* Sol: groc. Fons destacats i la data */
+  --color-sol-100: #fef6c7;
+  --color-sol-200: #fdec8a;
+  --color-sol-300: #fcdc4d;
+  --color-sol-400: #fbc824;
+  --color-sol-500: #f2a90b;
+
+  /* Mar: turquesa. Botons i títols */
+  --color-mar-50: #effefb;
+  --color-mar-100: #c8fff3;
+  --color-mar-200: #91fee8;
+  --color-mar-500: #0fb8a6;
+  --color-mar-600: #089488;
+  --color-mar-700: #0b766e;
+  --color-mar-800: #0f5d58;
+
+  /* Gerd: corall. Detalls i el compte enrere */
+  --color-gerd-100: #ffe4e6;
+  --color-gerd-400: #fb7185;
+  --color-gerd-500: #f43f5e;
+  --color-gerd-600: #e11d48;
+
+  /* Verdera: el verd fosc de la serra, com a la web de la cursa. Text */
+  --color-verdera-100: #dfece4;
+  --color-verdera-300: #95bea7;
+  --color-verdera-700: #2a5241;
+  --color-verdera-800: #234236;
+  --color-verdera-900: #1d372d;
+  --color-verdera-950: #0f1f19;
+
+  --color-crema: #fffbf0;
+
+  /* Lletra arrodonida si el sistema en té (Mac, iPhone); si no, la de sempre */
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}

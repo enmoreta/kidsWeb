@@ -1,0 +1,55 @@
+# Balcó de l'Empordà Kids — web de les curses infantils
+
+Web d'una sola pàgina amb tota la informació de les curses infantils, amb colors més alegres que la de la cursa. Es publica des del repositori `enmoreta/kidsWeb` (https://enmoreta.github.io/kidsWeb/) i anirà a `kids.balcoemporda.cat`.
+
+Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 i GitHub Pages.
+
+| Fitxer | Contingut |
+| --- | --- |
+| `data/kids.json` | Tota la informació: data, hora, lloc, enllaços, horari, categories, consells, edicions anteriors i enllaços a les curses dels grans |
+| `esquemes/kids.schema.json` | Esquema de `kids.json`: l'editor suggereix els camps i marca els errors |
+| `src/plantilles.mjs` | L'HTML de la pàgina |
+| `src/build.mjs` | Comprova les dades i genera `dist/index.html` |
+| `src/input.css` | Tailwind amb els colors `sol` (groc), `mar` (turquesa), `gerd` (corall) i el verd `verdera` de la cursa |
+| `public/img/` | Logo de la cursa i de l'associació |
+
+## Editar-la
+
+El més fàcil és amb l'editor local (`C:\Codi\EditorExcursions`), botó **Kids**. Desa, prem **Comprovar la web** i publica-ho amb **Publicar**.
+
+- Les llistes buides (`categories`, `consells`) no surten a la web. Quan les ompliu, apareixen soles, i també al menú.
+- Si `inscripcions` és `null`, surt «Inscripcions aviat». Si `mapa` és `null`, no surt «Com arribar-hi».
+- El compte enrere («Falten N dies!») el calcula el navegador. Quan passa el dia, diu que aviat s'anunciarà la propera edició.
+
+## Treballar-hi
+
+```powershell
+cd C:\Codi\KidsBalcoEmporda; npm install
+```
+
+```powershell
+cd C:\Codi\KidsBalcoEmporda; npm run dev
+```
+
+La pàgina es pot provar a http://localhost:5182 (la cursa fa servir el 5180 i l'associació el 5181).
+
+## Domini
+
+Quan hi hagi `balcoemporda.cat`, al registrador s'afegeix un registre més:
+
+| Nom | Tipus | Valor |
+| --- | --- | --- |
+| `kids` | CNAME | `enmoreta.github.io` |
+
+I en aquest repositori, a **Settings › Pages › Custom domain**: `kids.balcoemporda.cat`. Quan la comprovació surti en verd, marca **Enforce HTTPS**.
+
+Després cal canviar els enllaços a les altres webs pels del domini: el peu de `src/plantilles.mjs` i `mesGrans` a `data/kids.json`. A la web de la cursa també es pot posar un enllaç cap a aquesta.
+
+## Pendent de revisar amb la junta
+
+- **Web del Consell** (`webConsell`): no l'he trobada. Quan hi sigui, surt una targeta «Categories, recorreguts i inscripcions».
+- **Categories**: ja hi són les cinc (Sub-14 a Sub-6), amb el recorregut i la ruta de Wikiloc. Falten les edats o anys de naixement (`edats`) i l'hora de sortida de cada categoria (`hora`).
+- **Consells per a les famílies**: no n'hi ha dades. No s'ha inventat res.
+- **Lloc**: les dades de la cursa diuen «Mas Cusí» i el resum d'activitats, «Can Cusí». Cal triar-ne un, i posar l'enllaç del mapa.
+- **Noms**: a la web de la cursa, «Mini» és la cursa de 12 a 17 anys, però del 2023 al 2025 «Mini Balcó» era la cursa infantil. A «Edicions anteriors» es manté el nom que tenia cada any.
+- **Menors**: res de classificacions amb noms. Les fotos, només amb consentiment i millor de grup o d'esquena.
