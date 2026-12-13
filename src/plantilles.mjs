@@ -385,9 +385,9 @@ function comparar(valor, objectiu, marge, unitat) {
   return { ok: true, text: "dins del marge" };
 }
 
-export function feec(k, f, rutes) {
-  const titol = `${f.titol} · ${k.nom}`;
-  const descripcio = `Recorreguts proposats per al circuit de curses de muntanya de la FEEC: ${rutes.map((r) => `${r.categoria} (${km(r.metres)})`).join(", ")}.`;
+// El cos de les dues pàgines de la FEEC. Amb «sola», el de proposta-feec.html: sense cap enllaç (ni a l'inici, ni als GPX,
+// ni a OpenStreetMap), amb el text de la proposta i els logos dels organitzadors a dalt.
+function cosFeec(k, f, rutes, sola = false) {
 
   const targeta = (r) => {
     const color = colorDorsal(r.categoria);
@@ -420,21 +420,35 @@ export function feec(k, f, rutes) {
     </div>
     <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 font-bold text-mar-700">
       <button type="button" data-veure="${esc(r.categoria)}" class="hover:underline">🗺️ Veure-la al mapa</button>
-      <a href="${esc(r.gpx)}" download class="hover:underline">⬇️ Baixa el GPX</a>
+      ${sola ? "" : `<a href="${esc(r.gpx)}" download class="hover:underline">⬇️ Baixa el GPX</a>`}
     </div>
   </article>`;
   };
 
-  const cos = `
-<section class="bg-sol-300 pb-10 pt-10">
+  const p = f.proposta;
+  const cap = sola
+    ? `<section class="bg-sol-300 pb-10 pt-8">
+  <div class="mx-auto max-w-5xl px-4">
+    <div class="grid gap-4 sm:grid-cols-3">
+      ${p.organitzadors.map((o) => `<div class="flex items-center gap-3"><img src="${esc(o.logo)}" alt="Logo: ${esc(o.nom)}" class="size-20 shrink-0 rounded-full bg-white object-contain p-1 shadow-sm"><span class="font-display text-lg font-bold leading-tight text-verdera-900">${esc(o.nom)}</span></div>`).join("\n      ")}
+    </div>
+    <h1 class="mt-8 font-display text-4xl font-extrabold text-verdera-900 sm:text-5xl">🏔️ ${esc(p.titol)}</h1>
+    <div class="mt-4 max-w-3xl space-y-3 text-xl font-semibold text-verdera-800">
+      ${(p.text ?? []).map((x) => `<p>${esc(x)}</p>`).join("\n      ")}
+    </div>
+  </div>
+</section>`
+    : `<section class="bg-sol-300 pb-10 pt-10">
   <div class="mx-auto max-w-5xl px-4">
     <a href="index.html" class="font-bold text-verdera-800 hover:underline">← Tornar a l'inici</a>
     <h1 class="mt-3 font-display text-5xl font-extrabold text-verdera-900 sm:text-6xl">🏔️ ${esc(f.titol)}</h1>
     <div class="mt-3 max-w-3xl space-y-3 text-xl font-semibold text-verdera-800">
-      ${(f.text ?? []).map((p) => `<p>${esc(p)}</p>`).join("\n      ")}
+      ${(f.text ?? []).map((x) => `<p>${esc(x)}</p>`).join("\n      ")}
     </div>
   </div>
-</section>
+</section>`;
+
+  return `${cap}
 
 <div class="mx-auto mt-10 max-w-5xl space-y-10 px-4">
   <section aria-label="Mapa de totes les rutes">
@@ -456,7 +470,8 @@ export function feec(k, f, rutes) {
 (() => {
   const rutes = ${JSON.stringify(rutes.map((r) => ({ categoria: r.categoria, color: colorDorsal(r.categoria), tracat: r.traçat })))};
   const mapa = L.map("mapa-feec", { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false });
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' }).addTo(mapa);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: ${sola ? "'&copy; OpenStreetMap'" : `'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'`} }).addTo(mapa);
+  ${sola ? "mapa.attributionControl.setPrefix(false);" : ""}
 
   // Fletxes del sentit de la marxa, cada ~250 m (la primera a 100 m de la sortida)
   const metres = (a, b) => { const f1 = a[0] * Math.PI / 180, f2 = b[0] * Math.PI / 180, df = f2 - f1, dl = (b[1] - a[1]) * Math.PI / 180; return 12742000 * Math.asin(Math.sqrt(Math.sin(df / 2) ** 2 + Math.cos(f1) * Math.cos(f2) * Math.sin(dl / 2) ** 2)); };
@@ -491,7 +506,38 @@ export function feec(k, f, rutes) {
   veure("totes");
 })();
 </script>`;
+}
 
-  const leaflet = `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">\n`;
-  return pagina(k, { titol, descripcio, cos, capInicial: leaflet, ambFeec: true, actual: "feec" });
+const leafletCss = `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">\n`;
+const descripcioFeec = (rutes) => `Recorreguts proposats per al circuit de curses de muntanya de la FEEC: ${rutes.map((r) => `${r.categoria} (${km(r.metres)})`).join(", ")}.`;
+
+export function feec(k, f, rutes) {
+  return pagina(k, { titol: `${f.titol} · ${k.nom}`, descripcio: descripcioFeec(rutes), cos: cosFeec(k, f, rutes), capInicial: leafletCss, ambFeec: f.alMenu === true, actual: "feec" });
+}
+
+// proposta-feec.html: per passar-la a mà. No té menú ni peu, no enllaça enlloc i demana als cercadors que no la indexin.
+export function propostaFeec(k, f, rutes) {
+  const p = f.proposta;
+  return `<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>${esc(p.titol)}</title>
+<meta name="description" content="${esc(descripcioFeec(rutes))}">
+<meta name="theme-color" content="#fcdc4d">
+<link rel="icon" href="img/logo-cursa.svg" type="image/svg+xml">
+${leafletCss}<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="flex min-h-screen flex-col bg-crema text-verdera-950 antialiased">
+<main class="flex-1 pb-16">
+${cosFeec(k, f, rutes, true)}
+</main>
+<footer class="bg-verdera-900 text-verdera-100">
+  <div class="mx-auto max-w-5xl px-4 py-6 text-sm">Organitzen: ${esc(p.organitzadors.map((o) => o.nom).join(", ").replace(/, ([^,]*)$/, " i $1"))}</div>
+</footer>
+</body>
+</html>
+`;
 }

@@ -1,11 +1,12 @@
 // Genera dist/: copia public/, llegeix data/kids.json (i els GPX de data/rutes/) i escriu index.html i recorreguts.html.
-// Si hi ha data/feec.json (amb els GPX de data/feec/), també feec.html: les propostes per al circuit de la FEEC.
+// Si hi ha data/feec.json (amb els GPX de data/feec/), també feec.html: les propostes per al circuit de la FEEC;
+// i si té «proposta», proposta-feec.html, la mateixa informació per passar-la a mà, sense enllaços i sense que res hi enllaci.
 // El CSS el compila després Tailwind (vegeu package.json).
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { existsSync } from "node:fs";
-import { inici, recorreguts, feec } from "./plantilles.mjs";
+import { inici, recorreguts, feec, propostaFeec } from "./plantilles.mjs";
 import { llegirGpx, analitzar } from "./rutes.mjs";
 
 const arrel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -51,6 +52,8 @@ if (propostes) {
     rutesFeec.push({ ...r, ...dades });
   }
   if (!rutesFeec.length) errors.push("feec.json: no hi ha cap ruta");
+  for (const o of propostes.proposta?.organitzadors ?? [])
+    if (!/^img\/[^/]+$/.test(o.logo ?? "") || !existsSync(path.join(arrel, "public", o.logo))) errors.push(`feec.json: el logo «${o.logo ?? ""}» de «${o.nom ?? ""}» no és a public/img/`);
 }
 for (const g of kids.mesGrans ?? []) if (!g.nom || !enllac(g.url) || !g.url) errors.push(`mesGrans: «${g.nom ?? ""}» necessita nom i un enllaç https://`);
 if (errors.length) {
@@ -68,7 +71,10 @@ if (rutesFeec.length) await cp(path.join(arrel, "data", "feec"), path.join(dist,
 // Els enllaços a altres webs s'obren en una pestanya nova
 const pestanyaNova = (html) => html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
 const ambFeec = rutesFeec.length > 0;
-await writeFile(path.join(dist, "index.html"), pestanyaNova(inici(kids, voltes, ambFeec)), "utf8");
-if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanyaNova(recorreguts(kids, voltes, ambFeec)), "utf8");
+const feecAlMenu = ambFeec && propostes.alMenu === true; // si no, feec.html es fa però no s'hi enllaça
+await writeFile(path.join(dist, "index.html"), pestanyaNova(inici(kids, voltes, feecAlMenu)), "utf8");
+if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanyaNova(recorreguts(kids, voltes, feecAlMenu)), "utf8");
 if (ambFeec) await writeFile(path.join(dist, "feec.html"), pestanyaNova(feec(kids, propostes, rutesFeec)), "utf8");
-console.log(`Generades les pàgines a dist/ (${["inici", voltes.length && "recorreguts", ambFeec && "propostes FEEC"].filter(Boolean).join(", ")})`);
+// Sense pestanyaNova: no té cap enllaç
+if (ambFeec && propostes.proposta) await writeFile(path.join(dist, "proposta-feec.html"), propostaFeec(kids, propostes, rutesFeec), "utf8");
+console.log(`Generades les pàgines a dist/ (${["inici", voltes.length && "recorreguts", ambFeec && "propostes FEEC", ambFeec && propostes.proposta && "proposta FEEC sense enllaços"].filter(Boolean).join(", ")})`);

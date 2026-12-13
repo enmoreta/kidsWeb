@@ -1,35 +1,132 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Propostes per a la FEEC (data/feec.json)",
-  "description": "La pàgina feec.html: els recorreguts proposats per entrar al circuit de la FEEC, un per categoria. Si el fitxer no hi és, la pàgina no es fa.",
+  "description": "La pàgina feec.html: els recorreguts proposats per entrar al circuit de la FEEC, un per categoria. Si el fitxer no hi és, la pàgina no es fa. Si té «proposta», també es fa proposta-feec.html: la mateixa informació amb el text de la proposta i els logos dels organitzadors, sense cap enllaç i sense que cap pàgina hi enllaci, per passar-la a qui calgui.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["titol", "rutes"],
+  "required": [
+    "titol",
+    "rutes"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
-    "titol": { "type": "string", "minLength": 1, "description": "Títol de la pàgina." },
-    "text": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Paràgrafs d'explicació, a dalt de la pàgina." },
+    "$schema": {
+      "type": "string"
+    },
+    "titol": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Títol de la pàgina."
+    },
+    "alMenu": {
+      "type": "boolean",
+      "default": false,
+      "description": "Si és true, feec.html surt al menú i té una targeta a l'inici. Si no, la pàgina es fa igualment però només s'hi arriba amb l'adreça."
+    },
+    "text": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Paràgrafs d'explicació, a dalt de la pàgina."
+    },
     "rutes": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["categoria", "gpx"],
+        "required": [
+          "categoria",
+          "gpx"
+        ],
         "properties": {
-          "categoria": { "type": "string", "pattern": "^Sub-\\d+$", "description": "Per exemple «Sub-10». El color és el del dorsal de la FEEC." },
-          "nom": { "type": "string", "description": "Nom de la categoria, per exemple «Benjamí»." },
-          "gpx": { "type": "string", "pattern": "^feec/[^/]+\\.gpx$", "description": "El GPX, dins de data/feec/, amb altituds (la distància, la pujada i el perfil en surten)." },
-          "text": { "type": "string", "description": "Per on passa." },
+          "categoria": {
+            "type": "string",
+            "pattern": "^Sub-\\d+$",
+            "description": "Per exemple «Sub-10». El color és el del dorsal de la FEEC."
+          },
+          "nom": {
+            "type": "string",
+            "description": "Nom de la categoria, per exemple «Benjamí»."
+          },
+          "gpx": {
+            "type": "string",
+            "pattern": "^feec/[^/]+\\.gpx$",
+            "description": "El GPX, dins de data/feec/, amb altituds (la distància, la pujada i el perfil en surten)."
+          },
+          "text": {
+            "type": "string",
+            "description": "Per on passa."
+          },
           "objectiu": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["metres", "pujada", "marge"],
+            "required": [
+              "metres",
+              "pujada",
+              "marge"
+            ],
             "description": "El que demana el reglament de la FEEC per a la categoria. Si no hi és, no es compara.",
             "properties": {
-              "metres": { "type": "number", "exclusiveMinimum": 0 },
-              "pujada": { "type": "number", "minimum": 0 },
-              "marge": { "type": "number", "minimum": 0, "description": "Marge en tant per cent, per exemple 15." }
+              "metres": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "pujada": {
+                "type": "number",
+                "minimum": 0
+              },
+              "marge": {
+                "type": "number",
+                "minimum": 0,
+                "description": "Marge en tant per cent, per exemple 15."
+              }
+            }
+          }
+        }
+      }
+    },
+    "proposta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "titol",
+        "organitzadors"
+      ],
+      "description": "La pàgina proposta-feec.html, per passar-la a mà (no surt enlloc de la web).",
+      "properties": {
+        "titol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "organitzadors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "nom",
+              "logo"
+            ],
+            "properties": {
+              "nom": {
+                "type": "string",
+                "minLength": 1
+              },
+              "logo": {
+                "type": "string",
+                "pattern": "^img/[^/]+$",
+                "description": "Dins de public/img/."
+              }
             }
           }
         }
