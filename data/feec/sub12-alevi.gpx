@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gpx xmlns:gpxtpx1="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:trp="http://www.garmin.com/xmlschemas/TripExtensions/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:osmand="https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v2" xmlns:ns7="http://trekbuddy.net/2009/01/gpx/nmea" version="1.1" creator="RouteConverter 3.8">
+    <metadata>
+        <time>2026-12-13T14:41:58.702Z</time>
+    </metadata>
+    <trk>
+        <name>Sub-12 (aleví): sense la Febrosa</name>
+        <trkseg>
+            <trkpt lat="42.309238" lon="3.153076"><ele>131.7</ele>
+                <name>Position 1</name>
+            </trkpt>
+            <trkpt lat="42.309196" lon="3.153132"><ele>132.5</ele>
+                <name>Position 2</name>
+            </trkpt>
+            <trkpt lat="42.309073" lon="3.153231"><ele>133.0</ele>
+                <name>Position 3</name>
+            </trkpt>
+            <trkpt lat="42.30897" lon="3.153185"><ele>132.5</ele>
+                <name>Position 4</name>
+            </trkpt>
+            <trkpt lat="42.308813" lon="3.153155"><ele>132.4</ele>
+                <name>Position 5</name>
+            </trkpt>
+            <trkpt lat="42.308648" lon="3.153201"><ele>134.4</ele>
+                <name>Position 6</name>
+            </trkpt>
+            <trkpt lat="42.308444" lon="3.153265"><ele>134.6</ele>
+                <name>Position 7</name>
+            </trkpt>
+            <trkpt lat="42.308364" lon="3.153319"><ele>134.6</ele>
+                <name>Position 8</name>
+            </trkpt>
+            <trkpt lat="42.308422" lon="3.153414"><ele>134.8</ele>
+                <name>Position 9</name>
+            </trkpt>
+            <trkpt lat="42.308466" lon="3.15348"><ele>135.6</ele>
+                <name>Position 10</name>
+            </trkpt>
+            <trkpt lat="42.308556" lon="3.153594"><ele>136.8</ele>
+                <name>Position 11</name>
+            </trkpt>
+            <trkpt lat="42.308631" lon="3.153678"><ele>137.4</ele>
+                <name>Position 12</name>
+            </trkpt>
+            <trkpt lat="42.308647" lon="3.153755"><ele>137.4</ele>
+                <name>Position 13</name>
+            </trkpt>
+            <trkpt lat="42.308711" lon="3.153764"><ele>137.6</ele>
+                <name>Position 14</name>
+            </trkpt>
+            <trkpt lat="42.308761" lon="3.15379"><ele>137.8</ele>
+                <name>Position 15</name>
+            </trkpt>
+            <trkpt lat="42.308838" lon="3.153847"><ele>138.2</ele>
+                <name>Position 16</name>
+            </trkpt>
+            <trkpt lat="42.308864" lon="3.15387"><ele>138.6</ele>
+                <name>Position 17</name>
+            </trkpt>
+            <trkpt lat="42.308896" lon="3.153894"><ele>138.8</ele>
+                <name>Position 18</name>
+            </trkpt>
+            <trkpt lat="42.308924" lon="3.153911"><ele>139.2</ele>
+                <name>Position 19</name>
+            </trkpt>
+            <trkpt lat="42.308953" lon="3.153932"><ele>139.6</ele>
+                <name>Position 20</name>
+            </trkpt>
+            <trkpt lat="42.308982" lon="3.15395"><ele>140.2</ele>
+                <name>Position 21</name>
+            </trkpt>
+            <trkpt lat="42.309057" lon="3.15401"><ele>140.6</ele>
+                <name>Position 22</name>
+            </trkpt>
+            <trkpt lat="42.309083" lon="3.154042"><ele>141.0</ele>
+                <name>Position 23</name>
+            </trkpt>
+            <trkpt lat="42.309105" lon="3.154078"><ele>141.4</ele>
+                <name>Position 24</name>
+            </trkpt>
+            <trkpt lat="42.309126" lon="3.15412"><ele>141.8</ele>
+                <name>Position 25</name>
+            </trkpt>
+            <trkpt lat="42.309144" lon="3.154156"><ele>142.4</ele>
+                <name>Position 26</name>
+            </trkpt>
+            <trkpt lat="42.30916" lon="3.154196"><ele>142.8</ele>
+                <name>Position 27</name>
+            </trkpt>
+            <trkpt lat="42.30917" lon="3.154236"><ele>143.2</ele>
+                <name>Position 28</name>
+            </trkpt>
+            <trkpt lat="42.309178" lon="3.154277"><ele>143.8</ele>
+                <name>Position 29</name>
+            </trkpt>
+            <trkpt lat="42.309183" lon="3.154319"><ele>144.4</ele>
+                <name>Position 30</name>
+            </trkpt>
+            <trkpt lat="42.30919" lon="3.154364"><ele>145.2</ele>
+                <name>Position 31</name>
+            </trkpt>
+            <trkpt lat="42.309198" lon="3.154407"><ele>145.4</ele>
+                <name>Position 32</name>
+            </trkpt>
+            <trkpt lat="42.309211" lon="3.154449"><ele>146.0</ele>
+                <name>Position 33</name>
+            </trkpt>
+            <trkpt lat="42.309219" lon="3.154492"><ele>146.4</ele>
+                <name>Position 34</name>
+            </trkpt>
+            <trkpt lat="42.309232" lon="3.154534"><ele>146.6</ele>
+                <name>Position 35</name>
+            </trkpt>
+            <trkpt lat="42.30924" lon="3.154575"><ele>146.8</ele>
+                <name>Position 36</name>
+            </trkpt>
+            <trkpt lat="42.309255" lon="3.154614"><ele>146.9</ele>
+                <name>Position 37</name>
+            </trkpt>
+            <trkpt lat="42.309272" lon="3.15465"><ele>147.2</ele>
+                <name>Position 38</name>
+            </trkpt>
+            <trkpt lat="42.30929" lon="3.154683"><ele>147.4</ele>
+                <name>Position 39</name>
+            </trkpt>
+            <trkpt lat="42.309308" lon="3.154718"><ele>147.6</ele>
+                <name>Position 40</name>
+            </trkpt>
+            <trkpt lat="42.309326" lon="3.154756"><ele>148.0</ele>
+                <name>Position 41</name>
+            </trkpt>
+            <trkpt lat="42.309342" lon="3.154794"><ele>148.2</ele>
+                <name>Position 42</name>
+            </trkpt>
+            <trkpt lat="42.309349" lon="3.154834"><ele>148.4</ele>
+                <name>Position 43</name>
+            </trkpt>
+            <trkpt lat="42.309366" lon="3.154868"><ele>148.6</ele>
+                <name>Position 44</name>
+            </trkpt>
+            <trkpt lat="42.309383" lon="3.154905"><ele>148.6</ele>
+                <name>Position 45</name>
+            </trkpt>
+            <trkpt lat="42.30946" lon="3.155052"><ele>148.8</ele>
+                <name>Position 46</name>
+            </trkpt>
+            <trkpt lat="42.309485" lon="3.155076"><ele>148.8</ele>
+                <name>Position 47</name>
+            </trkpt>
+            <trkpt lat="42.30951" lon="3.155104"><ele>148.8</ele>
+                <name>Position 48</name>
+            </trkpt>
+            <trkpt lat="42.309534" lon="3.155137"><ele>148.8</ele>
+                <name>Position 49</name>
+            </trkpt>
+            <trkpt lat="42.309557" lon="3.155174"><ele>148.8</ele>
+                <name>Position 50</name>
+            </trkpt>
+            <trkpt lat="42.309583" lon="3.155203"><ele>148.8</ele>
+                <name>Position 51</name>
+            </trkpt>
+            <trkpt lat="42.309604" lon="3.155236"><ele>149.0</ele>
+                <name>Position 52</name>
+            </trkpt>
+            <trkpt lat="42.309619" lon="3.155274"><ele>149.4</ele>
+                <name>Position 53</name>
+            </trkpt>
+            <trkpt lat="42.30964" lon="3.155305"><ele>149.6</ele>
+                <name>Position 54</name>
+            </trkpt>
+            <trkpt lat="42.309753" lon="3.15534"><ele>150.4</ele>
+                <name>Position 55</name>
+            </trkpt>
+            <trkpt lat="42.309789" lon="3.155347"><ele>150.4</ele>
+                <name>Position 56</name>
+            </trkpt>
+            <trkpt lat="42.30982" lon="3.155356"><ele>150.6</ele>
+                <name>Position 57</name>
+            </trkpt>
+            <trkpt lat="42.309851" lon="3.155366"><ele>150.8</ele>
+                <name>Position 58</name>
+            </trkpt>
+            <trkpt lat="42.309884" lon="3.155376"><ele>151.0</ele>
+                <name>Position 59</name>
+            </trkpt>
+            <trkpt lat="42.309914" lon="3.15539"><ele>151.2</ele>
+                <name>Position 60</name>
+            </trkpt>
+            <trkpt lat="42.309948" lon="3.155399"><ele>151.5</ele>
+                <name>Position 61</name>
+            </trkpt>
+            <trkpt lat="42.309985" lon="3.155411"><ele>151.6</ele>
+                <name>Position 62</name>
+            </trkpt>
+            <trkpt lat="42.310021" lon="3.155423"><ele>151.8</ele>
+                <name>Position 63</name>
+            </trkpt>
+            <trkpt lat="42.310057" lon="3.155437"><ele>151.8</ele>
+                <name>Position 64</name>
+            </trkpt>
+            <trkpt lat="42.310086" lon="3.155456"><ele>152.0</ele>
+                <name>Position 65</name>
+            </trkpt>
+            <trkpt lat="42.310115" lon="3.15548"><ele>152.2</ele>
+                <name>Position 66</name>
+            </trkpt>
+            <trkpt lat="42.31014" lon="3.155506"><ele>152.4</ele>
+                <name>Position 67</name>
+            </trkpt>
+            <trkpt lat="42.310201" lon="3.155558"><ele>152.8</ele>
+                <name>Position 68</name>
+            </trkpt>
+            <trkpt lat="42.310277" lon="3.155551"><ele>153.0</ele>
+                <name>Position 69</name>
+            </trkpt>
+            <trkpt lat="42.310311" lon="3.155543"><ele>153.2</ele>
+                <name>Position 70</name>
+            </trkpt>
+            <trkpt lat="42.310344" lon="3.155531"><ele>153.2</ele>
+                <name>Position 71</name>
+            </trkpt>
+            <trkpt lat="42.310376" lon="3.155522"><ele>153.4</ele>
+                <name>Position 72</name>
+            </trkpt>
+            <trkpt lat="42.31041" lon="3.155513"><ele>153.4</ele>
+                <name>Position 73</name>
+            </trkpt>
+            <trkpt lat="42.310446" lon="3.155512"><ele>153.6</ele>
+                <name>Position 74</name>
+            </trkpt>
+            <trkpt lat="42.310479" lon="3.155527"><ele>153.8</ele>
+                <name>Position 75</name>
+            </trkpt>
+            <trkpt lat="42.310511" lon="3.155539"><ele>153.8</ele>
+                <name>Position 76</name>
+            </trkpt>
+            <trkpt lat="42.31054" lon="3.155557"><ele>154.0</ele>
+                <name>Position 77</name>
+            </trkpt>
+            <trkpt lat="42.310685" lon="3.155635"><ele>155.2</ele>
+                <name>Position 78</name>
+            </trkpt>
+            <trkpt lat="42.310715" lon="3.15565"><ele>155.2</ele>
+                <name>Position 79</name>
+            </trkpt>
+            <trkpt lat="42.310753" lon="3.15568"><ele>155.4</ele>
+                <name>Position 80</name>
+            </trkpt>
+            <trkpt lat="42.310822" lon="3.155689"><ele>155.7</ele>
+                <name>Position 81</name>
+            </trkpt>
+            <trkpt lat="42.310738" lon="3.155961"><ele>156.8</ele>
+                <name>Position 82</name>
+            </trkpt>
+            <trkpt lat="42.310632" lon="3.15621"><ele>158.4</ele>
+                <name>Position 83</name>
+            </trkpt>
+            <trkpt lat="42.310596" lon="3.156409"><ele>159.8</ele>
+                <name>Position 84</name>
+            </trkpt>
+            <trkpt lat="42.310676" lon="3.156733"><ele>162.6</ele>
+                <name>Position 85</name>
+            </trkpt>
+            <trkpt lat="42.310746" lon="3.15689"><ele>164.0</ele>
+                <name>Position 86</name>
+            </trkpt>
+            <trkpt lat="42.310559" lon="3.156971"><ele>163.6</ele>
+                <name>Position 87</name>
+            </trkpt>
+            <trkpt lat="42.310513" lon="3.156998"><ele>163.8</ele>
+                <name>Position 88</name>
+            </trkpt>
+            <trkpt lat="42.31048" lon="3.157078"><ele>164.1</ele>
+                <name>Position 89</name>
+            </trkpt>
+            <trkpt lat="42.310415" lon="3.157312"><ele>165.8</ele>
+                <name>Position 90</name>
+            </trkpt>
+            <trkpt lat="42.310388" lon="3.157396"><ele>166.0</ele>
+                <name>Position 91</name>
+            </trkpt>
+            <trkpt lat="42.3103" lon="3.157498"><ele>166.4</ele>
+                <name>Position 92</name>
+            </trkpt>
+            <trkpt lat="42.310245" lon="3.15758"><ele>166.6</ele>
+                <name>Position 93</name>
+            </trkpt>
+            <trkpt lat="42.310221" lon="3.157622"><ele>166.6</ele>
+                <name>Position 94</name>
+            </trkpt>
+            <trkpt lat="42.310191" lon="3.157667"><ele>166.6</ele>
+                <name>Position 95</name>
+            </trkpt>
+            <trkpt lat="42.31014" lon="3.157687"><ele>166.6</ele>
+                <name>Position 96</name>
+            </trkpt>
+            <trkpt lat="42.310094" lon="3.157687"><ele>166.6</ele>
+                <name>Position 97</name>
+            </trkpt>
+            <trkpt lat="42.310044" lon="3.157682"><ele>166.2</ele>
+                <name>Position 98</name>
+            </trkpt>
+            <trkpt lat="42.309991" lon="3.157697"><ele>165.8</ele>
+                <name>Position 99</name>
+            </trkpt>
+            <trkpt lat="42.309932" lon="3.157725"><ele>165.3</ele>
+                <name>Position 100</name>
+            </trkpt>
+            <trkpt lat="42.309869" lon="3.157764"><ele>165.0</ele>
+                <name>Position 101</name>
+            </trkpt>
+            <trkpt lat="42.309792" lon="3.157827"><ele>164.6</ele>
+                <name>Position 102</name>
+            </trkpt>
+            <trkpt lat="42.309836" lon="3.15785"><ele>164.6</ele>
+                <name>Position 103</name>
+            </trkpt>
+            <trkpt lat="42.309783" lon="3.158023"><ele>164.6</ele>
+                <name>Position 104</name>
+            </trkpt>
+            <trkpt lat="42.309738" lon="3.158126"><ele>164.6</ele>
+                <name>Position 105</name>
+            </trkpt>
+            <trkpt lat="42.309719" lon="3.15816"><ele>164.6</ele>
+                <name>Position 106</name>
+            </trkpt>
+            <trkpt lat="42.309631" lon="3.158343"><ele>164.8</ele>
+                <name>Position 107</name>
+            </trkpt>
+            <trkpt lat="42.309586" lon="3.158406"><ele>164.8</ele>
+                <name>Position 108</name>
+            </trkpt>
+            <trkpt lat="42.309569" lon="3.158419"><ele>164.8</ele>
+                <name>Position 109</name>
+            </trkpt>
+            <trkpt lat="42.309534" lon="3.158472"><ele>164.8</ele>
+                <name>Position 110</name>
+            </trkpt>
+            <trkpt lat="42.309495" lon="3.158484"><ele>164.8</ele>
+                <name>Position 111</name>
+            </trkpt>
+            <trkpt lat="42.30946" lon="3.158431"><ele>164.6</ele>
+                <name>Position 112</name>
+            </trkpt>
+            <trkpt lat="42.309432" lon="3.158364"><ele>164.6</ele>
+                <name>Position 113</name>
+            </trkpt>
+            <trkpt lat="42.309362" lon="3.158265"><ele>163.8</ele>
+                <name>Position 114</name>
+            </trkpt>
+            <trkpt lat="42.309345" lon="3.158237"><ele>163.6</ele>
+                <name>Position 115</name>
+            </trkpt>
+            <trkpt lat="42.309307" lon="3.158186"><ele>162.6</ele>
+                <name>Position 116</name>
+            </trkpt>
+            <trkpt lat="42.309215" lon="3.158071"><ele>161.2</ele>
+                <name>Position 117</name>
+            </trkpt>
+            <trkpt lat="42.309196" lon="3.158062"><ele>160.9</ele>
+                <name>Position 118</name>
+            </trkpt>
+            <trkpt lat="42.309104" lon="3.157985"><ele>159.3</ele>
+                <name>Position 119</name>
+            </trkpt>
+            <trkpt lat="42.309018" lon="3.157984"><ele>157.5</ele>
+                <name>Position 120</name>
+            </trkpt>
+            <trkpt lat="42.308937" lon="3.157965"><ele>157.0</ele>
+                <name>Position 121</name>
+            </trkpt>
+            <trkpt lat="42.308881" lon="3.15795"><ele>156.8</ele>
+                <name>Position 122</name>
+            </trkpt>
+            <trkpt lat="42.308893" lon="3.158038"><ele>157.0</ele>
+                <name>Position 123</name>
+            </trkpt>
+            <trkpt lat="42.308945" lon="3.158106"><ele>157.3</ele>
+                <name>Position 124</name>
+            </trkpt>
+            <trkpt lat="42.308963" lon="3.158187"><ele>157.6</ele>
+                <name>Position 125</name>
+            </trkpt>
+            <trkpt lat="42.308936" lon="3.158265"><ele>157.8</ele>
+                <name>Position 126</name>
+            </trkpt>
+            <trkpt lat="42.308904" lon="3.158308"><ele>157.8</ele>
+                <name>Position 127</name>
+            </trkpt>
+            <trkpt lat="42.308875" lon="3.158353"><ele>158.0</ele>
+                <name>Position 128</name>
+            </trkpt>
+            <trkpt lat="42.308817" lon="3.158438"><ele>158.0</ele>
+                <name>Position 129</name>
+            </trkpt>
+            <trkpt lat="42.308784" lon="3.158469"><ele>158.0</ele>
+                <name>Position 130</name>
+            </trkpt>
+            <trkpt lat="42.308756" lon="3.158494"><ele>158.2</ele>
+                <name>Position 131</name>
+            </trkpt>
+            <trkpt lat="42.308735" lon="3.158516"><ele>158.2</ele>
+                <name>Position 132</name>
+            </trkpt>
+            <trkpt lat="42.308714" lon="3.158537"><ele>158.2</ele>
+                <name>Position 133</name>
+            </trkpt>
+            <trkpt lat="42.308705" lon="3.158545"><ele>158.2</ele>
+                <name>Position 134</name>
+            </trkpt>
+            <trkpt lat="42.308676" lon="3.158618"><ele>158.5</ele>
+                <name>Position 135</name>
+            </trkpt>
+            <trkpt lat="42.308656" lon="3.158644"><ele>158.6</ele>
+                <name>Position 136</name>
+            </trkpt>
+            <trkpt lat="42.30863" lon="3.158687"><ele>159.0</ele>
+                <name>Position 137</name>
+            </trkpt>
+            <trkpt lat="42.308622" lon="3.158696"><ele>159.0</ele>
+                <name>Position 138</name>
+            </trkpt>
+            <trkpt lat="42.308597" lon="3.158764"><ele>159.5</ele>
+                <name>Position 139</name>
+            </trkpt>
+            <trkpt lat="42.308574" lon="3.158834"><ele>159.6</ele>
+                <name>Position 140</name>
+            </trkpt>
+            <trkpt lat="42.308519" lon="3.15886"><ele>159.8</ele>
+                <name>Position 141</name>
+            </trkpt>
+            <trkpt lat="42.308509" lon="3.158868"><ele>159.8</ele>
+                <name>Position 142</name>
+            </trkpt>
+            <trkpt lat="42.30849" lon="3.158863"><ele>159.8</ele>
+                <name>Position 143</name>
+            </trkpt>
+            <trkpt lat="42.308476" lon="3.158854"><ele>159.7</ele>
+                <name>Position 144</name>
+            </trkpt>
+            <trkpt lat="42.308418" lon="3.158755"><ele>159.2</ele>
+                <name>Position 145</name>
+            </trkpt>
+            <trkpt lat="42.308401" lon="3.158722"><ele>158.4</ele>
+                <name>Position 146</name>
+            </trkpt>
+            <trkpt lat="42.308303" lon="3.158514"><ele>155.4</ele>
+                <name>Position 147</name>
+            </trkpt>
+            <trkpt lat="42.308217" lon="3.158351"><ele>153.2</ele>
+                <name>Position 148</name>
+            </trkpt>
+            <trkpt lat="42.308169" lon="3.15833"><ele>152.9</ele>
+                <name>Position 149</name>
+            </trkpt>
+            <trkpt lat="42.308133" lon="3.158364"><ele>152.8</ele>
+                <name>Position 150</name>
+            </trkpt>
+            <trkpt lat="42.308068" lon="3.158429"><ele>152.4</ele>
+                <name>Position 151</name>
+            </trkpt>
+            <trkpt lat="42.308007" lon="3.158509"><ele>152.0</ele>
+                <name>Position 152</name>
+            </trkpt>
+            <trkpt lat="42.3079" lon="3.158636"><ele>152.0</ele>
+                <name>Position 153</name>
+            </trkpt>
+            <trkpt lat="42.307761" lon="3.158748"><ele>152.1</ele>
+                <name>Position 154</name>
+            </trkpt>
+            <trkpt lat="42.307635" lon="3.158891"><ele>152.6</ele>
+                <name>Position 155</name>
+            </trkpt>
+            <trkpt lat="42.30755" lon="3.159074"><ele>153.0</ele>
+                <name>Position 156</name>
+            </trkpt>
+            <trkpt lat="42.307427" lon="3.15922"><ele>153.6</ele>
+                <name>Position 157</name>
+            </trkpt>
+            <trkpt lat="42.307384" lon="3.159238"><ele>153.9</ele>
+                <name>Position 158</name>
+            </trkpt>
+            <trkpt lat="42.3068841" lon="3.1597865"><ele>158.5</ele>
+                <name>159 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3069347" lon="3.16015"><ele>162.8</ele>
+                <name>160 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3069863" lon="3.1605858"><ele>169.8</ele>
+                <name>161 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3069813" lon="3.1607762"><ele>172.6</ele>
+                <name>162 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3070101" lon="3.1608487"><ele>173.2</ele>
+                <name>163 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3070537" lon="3.1610874"><ele>177.0</ele>
+                <name>164 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3071837" lon="3.1610673"><ele>177.5</ele>
+                <name>165 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3073582" lon="3.1609801"><ele>179.3</ele>
+                <name>166 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3074881" lon="3.160736"><ele>180.0</ele>
+                <name>167 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3075843" lon="3.1605322"><ele>180.1</ele>
+                <name>168 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3077004" lon="3.1604249"><ele>181.0</ele>
+                <name>169 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3078422" lon="3.1602827"><ele>182.2</ele>
+                <name>170 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3080882" lon="3.1602559"><ele>182.8</ele>
+                <name>171 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3081933" lon="3.1603149"><ele>183.0</ele>
+                <name>172 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3082974" lon="3.1601352"><ele>178.4</ele>
+                <name>173 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3083778" lon="3.1599381"><ele>174.0</ele>
+                <name>174 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3084393" lon="3.1597409"><ele>170.4</ele>
+                <name>175 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3084869" lon="3.159525"><ele>166.8</ele>
+                <name>176 Carrer Descartes, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3084918" lon="3.1592997"><ele>163.8</ele>
+                <name>177 Carrer Hegel 1, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.308467" lon="3.159187"><ele>162.0</ele>
+                <name>178 Carrer Hegel 1, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.308512" lon="3.159014"><ele>160.6</ele>
+                <name>Position 179</name>
+            </trkpt>
+            <trkpt lat="42.308557" lon="3.159037"><ele>161.0</ele>
+                <name>Position 180</name>
+            </trkpt>
+            <trkpt lat="42.30868" lon="3.159094"><ele>162.7</ele>
+                <name>Position 181</name>
+            </trkpt>
+            <trkpt lat="42.308849" lon="3.159169"><ele>165.0</ele>
+                <name>Position 182</name>
+            </trkpt>
+            <trkpt lat="42.308946" lon="3.159296"><ele>166.8</ele>
+                <name>Position 183</name>
+            </trkpt>
+            <trkpt lat="42.309003" lon="3.159403"><ele>168.6</ele>
+                <name>Position 184</name>
+            </trkpt>
+            <trkpt lat="42.309059" lon="3.159542"><ele>170.8</ele>
+                <name>Position 185</name>
+            </trkpt>
+            <trkpt lat="42.309079" lon="3.159555"><ele>171.2</ele>
+                <name>Position 186</name>
+            </trkpt>
+            <trkpt lat="42.309125" lon="3.159609"><ele>172.1</ele>
+                <name>Position 187</name>
+            </trkpt>
+            <trkpt lat="42.309135" lon="3.159635"><ele>172.4</ele>
+                <name>Position 188</name>
+            </trkpt>
+            <trkpt lat="42.309179" lon="3.159714"><ele>173.6</ele>
+                <name>Position 189</name>
+            </trkpt>
+            <trkpt lat="42.309197" lon="3.159732"><ele>174.0</ele>
+                <name>Position 190</name>
+            </trkpt>
+            <trkpt lat="42.309222" lon="3.159775"><ele>174.8</ele>
+                <name>Position 191</name>
+            </trkpt>
+            <trkpt lat="42.309238" lon="3.159827"><ele>175.3</ele>
+                <name>Position 192</name>
+            </trkpt>
+            <trkpt lat="42.309317" lon="3.159954"><ele>177.3</ele>
+                <name>Position 193</name>
+            </trkpt>
+            <trkpt lat="42.309387" lon="3.160063"><ele>178.8</ele>
+                <name>Position 194</name>
+            </trkpt>
+            <trkpt lat="42.309463" lon="3.160182"><ele>180.3</ele>
+                <name>Position 195</name>
+            </trkpt>
+            <trkpt lat="42.309532" lon="3.160283"><ele>182.1</ele>
+                <name>Position 196</name>
+            </trkpt>
+            <trkpt lat="42.309587" lon="3.160361"><ele>182.4</ele>
+                <name>Position 197</name>
+            </trkpt>
+            <trkpt lat="42.309602" lon="3.16038"><ele>182.4</ele>
+                <name>Position 198</name>
+            </trkpt>
+            <trkpt lat="42.309661" lon="3.160332"><ele>182.4</ele>
+                <name>Position 199</name>
+            </trkpt>
+            <trkpt lat="42.309695" lon="3.160277"><ele>182.2</ele>
+                <name>Position 200</name>
+            </trkpt>
+            <trkpt lat="42.309773" lon="3.160233"><ele>181.9</ele>
+                <name>Position 201</name>
+            </trkpt>
+            <trkpt lat="42.309882" lon="3.160216"><ele>181.8</ele>
+                <name>Position 202</name>
+            </trkpt>
+            <trkpt lat="42.310021" lon="3.160235"><ele>182.0</ele>
+                <name>Position 203</name>
+            </trkpt>
+            <trkpt lat="42.310035" lon="3.160231"><ele>182.2</ele>
+                <name>Position 204</name>
+            </trkpt>
+            <trkpt lat="42.310065" lon="3.16019"><ele>182.2</ele>
+                <name>Position 205</name>
+            </trkpt>
+            <trkpt lat="42.310088" lon="3.160151"><ele>182.0</ele>
+                <name>Position 206</name>
+            </trkpt>
+            <trkpt lat="42.31009" lon="3.160118"><ele>181.8</ele>
+                <name>Position 207</name>
+            </trkpt>
+            <trkpt lat="42.310081" lon="3.160093"><ele>181.6</ele>
+                <name>Position 208</name>
+            </trkpt>
+            <trkpt lat="42.310076" lon="3.159976"><ele>180.8</ele>
+                <name>Position 209</name>
+            </trkpt>
+            <trkpt lat="42.310086" lon="3.15985"><ele>180.3</ele>
+                <name>Position 210</name>
+            </trkpt>
+            <trkpt lat="42.310113" lon="3.159771"><ele>180.2</ele>
+                <name>Position 211</name>
+            </trkpt>
+            <trkpt lat="42.310148" lon="3.159735"><ele>180.2</ele>
+                <name>Position 212</name>
+            </trkpt>
+            <trkpt lat="42.310285" lon="3.159594"><ele>180.5</ele>
+                <name>Position 213</name>
+            </trkpt>
+            <trkpt lat="42.310411" lon="3.159585"><ele>181.1</ele>
+                <name>Position 214</name>
+            </trkpt>
+            <trkpt lat="42.310576" lon="3.159605"><ele>183.2</ele>
+                <name>Position 215</name>
+            </trkpt>
+            <trkpt lat="42.310659" lon="3.159587"><ele>184.6</ele>
+                <name>Position 216</name>
+            </trkpt>
+            <trkpt lat="42.31075" lon="3.15956"><ele>184.8</ele>
+                <name>Position 217</name>
+            </trkpt>
+            <trkpt lat="42.310759" lon="3.159643"><ele>185.2</ele>
+                <name>Position 218</name>
+            </trkpt>
+            <trkpt lat="42.310758" lon="3.159661"><ele>185.4</ele>
+                <name>Position 219</name>
+            </trkpt>
+            <trkpt lat="42.310744" lon="3.159721"><ele>185.9</ele>
+                <name>Position 220</name>
+            </trkpt>
+            <trkpt lat="42.310709" lon="3.159793"><ele>187.0</ele>
+                <name>Position 221</name>
+            </trkpt>
+            <trkpt lat="42.310707" lon="3.159824"><ele>187.3</ele>
+                <name>Position 222</name>
+            </trkpt>
+            <trkpt lat="42.310697" lon="3.159857"><ele>187.6</ele>
+                <name>Position 223</name>
+            </trkpt>
+            <trkpt lat="42.310693" lon="3.159923"><ele>188.4</ele>
+                <name>Position 224</name>
+            </trkpt>
+            <trkpt lat="42.310697" lon="3.159947"><ele>188.6</ele>
+                <name>Position 225</name>
+            </trkpt>
+            <trkpt lat="42.310717" lon="3.159996"><ele>189.4</ele>
+                <name>Position 226</name>
+            </trkpt>
+            <trkpt lat="42.310763" lon="3.160061"><ele>190.6</ele>
+                <name>Position 227</name>
+            </trkpt>
+            <trkpt lat="42.310802" lon="3.160123"><ele>192.3</ele>
+                <name>Position 228</name>
+            </trkpt>
+            <trkpt lat="42.310844" lon="3.160228"><ele>194.8</ele>
+                <name>Position 229</name>
+            </trkpt>
+            <trkpt lat="42.310887" lon="3.160312"><ele>196.9</ele>
+                <name>Position 230</name>
+            </trkpt>
+            <trkpt lat="42.310902" lon="3.160319"><ele>197.4</ele>
+                <name>Position 231</name>
+            </trkpt>
+            <trkpt lat="42.310942" lon="3.16032"><ele>198.0</ele>
+                <name>Position 232</name>
+            </trkpt>
+            <trkpt lat="42.311033" lon="3.160365"><ele>199.6</ele>
+                <name>Position 233</name>
+            </trkpt>
+            <trkpt lat="42.311017" lon="3.160434"><ele>200.2</ele>
+                <name>Position 234</name>
+            </trkpt>
+            <trkpt lat="42.311006" lon="3.160532"><ele>202.4</ele>
+                <name>Position 235</name>
+            </trkpt>
+            <trkpt lat="42.311013" lon="3.160563"><ele>203.0</ele>
+                <name>Position 236</name>
+            </trkpt>
+            <trkpt lat="42.311031" lon="3.160617"><ele>204.2</ele>
+                <name>Position 237</name>
+            </trkpt>
+            <trkpt lat="42.311026" lon="3.16067"><ele>205.0</ele>
+                <name>Position 238</name>
+            </trkpt>
+            <trkpt lat="42.311022" lon="3.160688"><ele>205.1</ele>
+                <name>Position 239</name>
+            </trkpt>
+            <trkpt lat="42.311027" lon="3.160708"><ele>205.5</ele>
+                <name>Position 240</name>
+            </trkpt>
+            <trkpt lat="42.311053" lon="3.160705"><ele>205.8</ele>
+                <name>Position 241</name>
+            </trkpt>
+            <trkpt lat="42.311101" lon="3.160709"><ele>206.8</ele>
+                <name>Position 242</name>
+            </trkpt>
+            <trkpt lat="42.311115" lon="3.160729"><ele>207.3</ele>
+                <name>Position 243</name>
+            </trkpt>
+            <trkpt lat="42.311149" lon="3.16079"><ele>209.0</ele>
+                <name>Position 244</name>
+            </trkpt>
+            <trkpt lat="42.311188" lon="3.160882"><ele>211.1</ele>
+                <name>Position 245</name>
+            </trkpt>
+            <trkpt lat="42.311234" lon="3.160975"><ele>213.1</ele>
+                <name>Position 246</name>
+            </trkpt>
+            <trkpt lat="42.311239" lon="3.160979"><ele>213.2</ele>
+                <name>Position 247</name>
+            </trkpt>
+            <trkpt lat="42.31126" lon="3.161032"><ele>214.1</ele>
+                <name>Position 248</name>
+            </trkpt>
+            <trkpt lat="42.311257" lon="3.161047"><ele>214.2</ele>
+                <name>Position 249</name>
+            </trkpt>
+            <trkpt lat="42.311258" lon="3.161062"><ele>214.4</ele>
+                <name>Position 250</name>
+            </trkpt>
+            <trkpt lat="42.311296" lon="3.161072"><ele>215.2</ele>
+                <name>Position 251</name>
+            </trkpt>
+            <trkpt lat="42.31133" lon="3.161128"><ele>216.6</ele>
+                <name>Position 252</name>
+            </trkpt>
+            <trkpt lat="42.311345" lon="3.161162"><ele>217.2</ele>
+                <name>Position 253</name>
+            </trkpt>
+            <trkpt lat="42.31136" lon="3.16119"><ele>217.8</ele>
+                <name>Position 254</name>
+            </trkpt>
+            <trkpt lat="42.311402" lon="3.161269"><ele>219.2</ele>
+                <name>Position 255</name>
+            </trkpt>
+            <trkpt lat="42.311414" lon="3.161292"><ele>219.8</ele>
+                <name>Position 256</name>
+            </trkpt>
+            <trkpt lat="42.311433" lon="3.161343"><ele>220.8</ele>
+                <name>Position 257</name>
+            </trkpt>
+            <trkpt lat="42.311442" lon="3.161352"><ele>221.0</ele>
+                <name>Position 258</name>
+            </trkpt>
+            <trkpt lat="42.311492" lon="3.161421"><ele>222.6</ele>
+                <name>Position 259</name>
+            </trkpt>
+            <trkpt lat="42.311542" lon="3.161525"><ele>225.2</ele>
+                <name>Position 260</name>
+            </trkpt>
+            <trkpt lat="42.311587" lon="3.161624"><ele>227.0</ele>
+                <name>Position 261</name>
+            </trkpt>
+            <trkpt lat="42.311591" lon="3.16164"><ele>227.4</ele>
+                <name>Position 262</name>
+            </trkpt>
+            <trkpt lat="42.311622" lon="3.161709"><ele>228.3</ele>
+                <name>Position 263</name>
+            </trkpt>
+            <trkpt lat="42.311664" lon="3.161803"><ele>229.8</ele>
+                <name>Position 264</name>
+            </trkpt>
+            <trkpt lat="42.311719" lon="3.161929"><ele>232.1</ele>
+                <name>Position 265</name>
+            </trkpt>
+            <trkpt lat="42.311734" lon="3.161972"><ele>232.6</ele>
+                <name>Position 266</name>
+            </trkpt>
+            <trkpt lat="42.31176" lon="3.161981"><ele>233.2</ele>
+                <name>Position 267</name>
+            </trkpt>
+            <trkpt lat="42.311832" lon="3.162001"><ele>234.7</ele>
+                <name>Position 268</name>
+            </trkpt>
+            <trkpt lat="42.31188" lon="3.162025"><ele>235.6</ele>
+                <name>Position 269</name>
+            </trkpt>
+            <trkpt lat="42.311917" lon="3.162016"><ele>236.2</ele>
+                <name>Position 270</name>
+            </trkpt>
+            <trkpt lat="42.31194" lon="3.162026"><ele>236.8</ele>
+                <name>Position 271</name>
+            </trkpt>
+            <trkpt lat="42.311965" lon="3.162053"><ele>237.2</ele>
+                <name>Position 272</name>
+            </trkpt>
+            <trkpt lat="42.312041" lon="3.16207"><ele>238.4</ele>
+                <name>Position 273</name>
+            </trkpt>
+            <trkpt lat="42.312089" lon="3.162098"><ele>239.6</ele>
+                <name>Position 274</name>
+            </trkpt>
+            <trkpt lat="42.312109" lon="3.16211"><ele>240.0</ele>
+                <name>Position 275</name>
+            </trkpt>
+            <trkpt lat="42.312204" lon="3.162209"><ele>242.0</ele>
+                <name>Position 276</name>
+            </trkpt>
+            <trkpt lat="42.31224" lon="3.162214"><ele>242.5</ele>
+                <name>Position 277</name>
+            </trkpt>
+            <trkpt lat="42.3123" lon="3.162194"><ele>243.6</ele>
+                <name>Position 278</name>
+            </trkpt>
+            <trkpt lat="42.312373" lon="3.162228"><ele>244.5</ele>
+                <name>Position 279</name>
+            </trkpt>
+            <trkpt lat="42.312396" lon="3.162228"><ele>244.8</ele>
+                <name>Position 280</name>
+            </trkpt>
+            <trkpt lat="42.312424" lon="3.162203"><ele>245.0</ele>
+                <name>Position 281</name>
+            </trkpt>
+            <trkpt lat="42.312436" lon="3.162169"><ele>245.3</ele>
+                <name>Position 282</name>
+            </trkpt>
+            <trkpt lat="42.312464" lon="3.162037"><ele>246.0</ele>
+                <name>Position 283</name>
+            </trkpt>
+            <trkpt lat="42.312454" lon="3.161929"><ele>246.2</ele>
+                <name>Position 284</name>
+            </trkpt>
+            <trkpt lat="42.312459" lon="3.161895"><ele>246.3</ele>
+                <name>Position 285</name>
+            </trkpt>
+            <trkpt lat="42.312532" lon="3.161759"><ele>246.4</ele>
+                <name>Position 286</name>
+            </trkpt>
+            <trkpt lat="42.312554" lon="3.161738"><ele>246.4</ele>
+                <name>Position 287</name>
+            </trkpt>
+            <trkpt lat="42.312646" lon="3.161663"><ele>246.0</ele>
+                <name>Position 288</name>
+            </trkpt>
+            <trkpt lat="42.312686" lon="3.16158"><ele>245.0</ele>
+                <name>Position 289</name>
+            </trkpt>
+            <trkpt lat="42.312712" lon="3.161517"><ele>244.5</ele>
+                <name>Position 290</name>
+            </trkpt>
+            <trkpt lat="42.312753" lon="3.161465"><ele>243.6</ele>
+                <name>Position 291</name>
+            </trkpt>
+            <trkpt lat="42.31283" lon="3.161373"><ele>241.6</ele>
+                <name>Position 292</name>
+            </trkpt>
+            <trkpt lat="42.312879" lon="3.161309"><ele>240.5</ele>
+                <name>Position 293</name>
+            </trkpt>
+            <trkpt lat="42.312888" lon="3.161303"><ele>240.5</ele>
+                <name>Position 294</name>
+            </trkpt>
+            <trkpt lat="42.312895" lon="3.16128"><ele>240.2</ele>
+                <name>Position 295</name>
+            </trkpt>
+            <trkpt lat="42.312889" lon="3.161272"><ele>240.1</ele>
+                <name>Position 296</name>
+            </trkpt>
+            <trkpt lat="42.312868" lon="3.161209"><ele>239.6</ele>
+                <name>Position 297</name>
+            </trkpt>
+            <trkpt lat="42.312867" lon="3.161187"><ele>239.6</ele>
+                <name>Position 298</name>
+            </trkpt>
+            <trkpt lat="42.312892" lon="3.161071"><ele>237.2</ele>
+                <name>Position 299</name>
+            </trkpt>
+            <trkpt lat="42.31294" lon="3.161037"><ele>237.0</ele>
+                <name>Position 300</name>
+            </trkpt>
+            <trkpt lat="42.312939" lon="3.160993"><ele>236.6</ele>
+                <name>Position 301</name>
+            </trkpt>
+            <trkpt lat="42.312878" lon="3.160972"><ele>235.4</ele>
+                <name>Position 302</name>
+            </trkpt>
+            <trkpt lat="42.312859" lon="3.160966"><ele>235.0</ele>
+                <name>Position 303</name>
+            </trkpt>
+            <trkpt lat="42.312794" lon="3.160928"><ele>232.5</ele>
+                <name>Position 304</name>
+            </trkpt>
+            <trkpt lat="42.31277" lon="3.160886"><ele>232.0</ele>
+                <name>Position 305</name>
+            </trkpt>
+            <trkpt lat="42.31278" lon="3.160848"><ele>231.8</ele>
+                <name>Position 306</name>
+            </trkpt>
+            <trkpt lat="42.312824" lon="3.160836"><ele>231.8</ele>
+                <name>Position 307</name>
+            </trkpt>
+            <trkpt lat="42.312832" lon="3.160836"><ele>231.8</ele>
+                <name>Position 308</name>
+            </trkpt>
+            <trkpt lat="42.312855" lon="3.160835"><ele>231.8</ele>
+                <name>Position 309</name>
+            </trkpt>
+            <trkpt lat="42.312865" lon="3.160826"><ele>231.8</ele>
+                <name>Position 310</name>
+            </trkpt>
+            <trkpt lat="42.312896" lon="3.160773"><ele>231.8</ele>
+                <name>Position 311</name>
+            </trkpt>
+            <trkpt lat="42.31292" lon="3.160741"><ele>231.6</ele>
+                <name>Position 312</name>
+            </trkpt>
+            <trkpt lat="42.312932" lon="3.160746"><ele>231.6</ele>
+                <name>Position 313</name>
+            </trkpt>
+            <trkpt lat="42.31296" lon="3.160767"><ele>231.8</ele>
+                <name>Position 314</name>
+            </trkpt>
+            <trkpt lat="42.313026" lon="3.1608"><ele>232.0</ele>
+                <name>Position 315</name>
+            </trkpt>
+            <trkpt lat="42.313042" lon="3.160789"><ele>232.2</ele>
+                <name>Position 316</name>
+            </trkpt>
+            <trkpt lat="42.31306" lon="3.160763"><ele>232.4</ele>
+                <name>Position 317</name>
+            </trkpt>
+            <trkpt lat="42.313078" lon="3.160727"><ele>232.8</ele>
+                <name>Position 318</name>
+            </trkpt>
+            <trkpt lat="42.313099" lon="3.160678"><ele>233.2</ele>
+                <name>Position 319</name>
+            </trkpt>
+            <trkpt lat="42.313147" lon="3.160593"><ele>233.8</ele>
+                <name>Position 320</name>
+            </trkpt>
+            <trkpt lat="42.31319" lon="3.16057"><ele>234.0</ele>
+                <name>Position 321</name>
+            </trkpt>
+            <trkpt lat="42.313251" lon="3.160458"><ele>234.6</ele>
+                <name>Position 322</name>
+            </trkpt>
+            <trkpt lat="42.313255" lon="3.160422"><ele>234.6</ele>
+                <name>Position 323</name>
+            </trkpt>
+            <trkpt lat="42.313258" lon="3.160283"><ele>234.2</ele>
+                <name>Position 324</name>
+            </trkpt>
+            <trkpt lat="42.313275" lon="3.160219"><ele>234.0</ele>
+                <name>Position 325</name>
+            </trkpt>
+            <trkpt lat="42.3133" lon="3.160166"><ele>234.0</ele>
+                <name>Position 326</name>
+            </trkpt>
+            <trkpt lat="42.313312" lon="3.160098"><ele>233.7</ele>
+                <name>Position 327</name>
+            </trkpt>
+            <trkpt lat="42.313318" lon="3.159982"><ele>233.4</ele>
+                <name>Position 328</name>
+            </trkpt>
+            <trkpt lat="42.313344" lon="3.159839"><ele>233.4</ele>
+                <name>Position 329</name>
+            </trkpt>
+            <trkpt lat="42.313384" lon="3.159698"><ele>233.6</ele>
+                <name>Position 330</name>
+            </trkpt>
+            <trkpt lat="42.313395" lon="3.159662"><ele>233.6</ele>
+                <name>Position 331</name>
+            </trkpt>
+            <trkpt lat="42.313417" lon="3.159524"><ele>234.0</ele>
+                <name>Position 332</name>
+            </trkpt>
+            <trkpt lat="42.313486" lon="3.159459"><ele>234.5</ele>
+                <name>Position 333</name>
+            </trkpt>
+            <trkpt lat="42.313536" lon="3.159422"><ele>235.4</ele>
+                <name>Position 334</name>
+            </trkpt>
+            <trkpt lat="42.313554" lon="3.159302"><ele>235.6</ele>
+                <name>Position 335</name>
+            </trkpt>
+            <trkpt lat="42.313541" lon="3.159235"><ele>235.4</ele>
+                <name>Position 336</name>
+            </trkpt>
+            <trkpt lat="42.313507" lon="3.159075"><ele>235.2</ele>
+                <name>Position 337</name>
+            </trkpt>
+            <trkpt lat="42.313514" lon="3.158927"><ele>235.4</ele>
+                <name>Position 338</name>
+            </trkpt>
+            <trkpt lat="42.313497" lon="3.158736"><ele>235.6</ele>
+                <name>Position 339</name>
+            </trkpt>
+            <trkpt lat="42.313474" lon="3.158601"><ele>235.6</ele>
+                <name>Position 340</name>
+            </trkpt>
+            <trkpt lat="42.313489" lon="3.158494"><ele>235.2</ele>
+                <name>Position 341</name>
+            </trkpt>
+            <trkpt lat="42.313507" lon="3.158482"><ele>235.4</ele>
+                <name>Position 342</name>
+            </trkpt>
+            <trkpt lat="42.313529" lon="3.158418"><ele>235.2</ele>
+                <name>Position 343</name>
+            </trkpt>
+            <trkpt lat="42.313545" lon="3.158397"><ele>235.2</ele>
+                <name>Position 344</name>
+            </trkpt>
+            <trkpt lat="42.313546" lon="3.158391"><ele>235.2</ele>
+                <name>Position 345</name>
+            </trkpt>
+            <trkpt lat="42.313582" lon="3.158372"><ele>235.4</ele>
+                <name>Position 346</name>
+            </trkpt>
+            <trkpt lat="42.313569" lon="3.158351"><ele>235.2</ele>
+                <name>Position 347</name>
+            </trkpt>
+            <trkpt lat="42.313259" lon="3.157922"><ele>225.4</ele>
+                <name>Position 348</name>
+            </trkpt>
+            <trkpt lat="42.312954" lon="3.156984"><ele>201.5</ele>
+                <name>Position 349</name>
+            </trkpt>
+            <trkpt lat="42.31254" lon="3.157094"><ele>196.6</ele>
+                <name>Position 350</name>
+            </trkpt>
+            <trkpt lat="42.312173" lon="3.15738"><ele>193.4</ele>
+                <name>Position 351</name>
+            </trkpt>
+            <trkpt lat="42.311995" lon="3.157056"><ele>183.7</ele>
+                <name>Position 352</name>
+            </trkpt>
+            <trkpt lat="42.311957" lon="3.156897"><ele>179.9</ele>
+                <name>Position 353</name>
+            </trkpt>
+            <trkpt lat="42.311623" lon="3.156634"><ele>170.4</ele>
+                <name>Position 354</name>
+            </trkpt>
+            <trkpt lat="42.311578" lon="3.156383"><ele>167.6</ele>
+                <name>Position 355</name>
+            </trkpt>
+            <trkpt lat="42.311253" lon="3.155911"><ele>162.0</ele>
+                <name>Position 356</name>
+            </trkpt>
+            <trkpt lat="42.310999" lon="3.155841"><ele>158.6</ele>
+                <name>Position 357</name>
+            </trkpt>
+            <trkpt lat="42.310844" lon="3.155674"><ele>155.6</ele>
+                <name>Position 358</name>
+            </trkpt>
+            <trkpt lat="42.310868" lon="3.155305"><ele>153.2</ele>
+                <name>Position 359</name>
+            </trkpt>
+            <trkpt lat="42.310303" lon="3.153994"><ele>144.6</ele>
+                <name>Position 360</name>
+            </trkpt>
+            <trkpt lat="42.309273" lon="3.152343"><ele>127.3</ele>
+                <name>Position 361</name>
+            </trkpt>
+            <trkpt lat="42.309252" lon="3.15232"><ele>127.1</ele>
+                <name>Position 362</name>
+            </trkpt>
+            <trkpt lat="42.309153" lon="3.152381"><ele>126.4</ele>
+                <name>Position 363</name>
+            </trkpt>
+            <trkpt lat="42.309119" lon="3.152436"><ele>126.0</ele>
+                <name>Position 364</name>
+            </trkpt>
+            <trkpt lat="42.309131" lon="3.152521"><ele>126.4</ele>
+                <name>Position 365</name>
+            </trkpt>
+            <trkpt lat="42.30916" lon="3.152663"><ele>128.4</ele>
+                <name>Position 366</name>
+            </trkpt>
+            <trkpt lat="42.309181" lon="3.152811"><ele>129.8</ele>
+                <name>Position 367</name>
+            </trkpt>
+            <trkpt lat="42.309162" lon="3.152914"><ele>130.1</ele>
+                <name>Position 368</name>
+            </trkpt>
+            <trkpt lat="42.309218" lon="3.153068"><ele>131.6</ele>
+                <name>Position 369</name>
+            </trkpt>
+            <trkpt lat="42.309269" lon="3.153048"><ele>131.7</ele>
+                <name>Position 370</name>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

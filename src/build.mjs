@@ -1,10 +1,11 @@
 // Genera dist/: copia public/, llegeix data/kids.json (i els GPX de data/rutes/) i escriu index.html i recorreguts.html.
+// Si hi ha data/feec.json (amb els GPX de data/feec/), també feec.html: les propostes per al circuit de la FEEC.
 // El CSS el compila després Tailwind (vegeu package.json).
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { existsSync } from "node:fs";
-import { inici, recorreguts } from "./plantilles.mjs";
+import { inici, recorreguts, feec } from "./plantilles.mjs";
 import { llegirGpx, analitzar } from "./rutes.mjs";
 
 const arrel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -36,6 +37,21 @@ for (const r of kids.recorreguts ?? []) {
   if (r.ruta && !enllac(r.ruta)) errors.push(`recorreguts: «${r.nom}»: l'enllaç de Wikiloc ha de començar per https://`);
   voltes.push({ ...r, ...dades, pujada: r.desnivell ?? dades.pujada });
 }
+// Propostes per a la FEEC (opcional)
+const fitxerFeec = path.join(arrel, "data", "feec.json");
+const propostes = existsSync(fitxerFeec) ? JSON.parse(await readFile(fitxerFeec, "utf8")) : null;
+const rutesFeec = [];
+if (propostes) {
+  if (!propostes.titol) errors.push("feec.json: falta el títol");
+  for (const r of propostes.rutes ?? []) {
+    const fitxer = path.join(arrel, "data", r.gpx ?? "");
+    if (!/^Sub-\d+$/.test(r.categoria ?? "") || !/^feec\/[^/]+\.gpx$/.test(r.gpx ?? "") || !existsSync(fitxer)) { errors.push(`feec.json: «${r.categoria ?? ""}» necessita una categoria com «Sub-10» i un GPX que existeixi a data/feec/ («${r.gpx ?? ""}»)`); continue; }
+    const dades = analitzar(llegirGpx(await readFile(fitxer, "utf8")));
+    if (dades.traçat.length < 2 || !dades.perfil.length) { errors.push(`feec.json: el GPX «${r.gpx}» no té traçat o no té altituds`); continue; }
+    rutesFeec.push({ ...r, ...dades });
+  }
+  if (!rutesFeec.length) errors.push("feec.json: no hi ha cap ruta");
+}
 for (const g of kids.mesGrans ?? []) if (!g.nom || !enllac(g.url) || !g.url) errors.push(`mesGrans: «${g.nom ?? ""}» necessita nom i un enllaç https://`);
 if (errors.length) {
   console.error("No s'ha generat la web. Errors a data/kids.json:\n- " + errors.join("\n- "));
@@ -47,9 +63,12 @@ await mkdir(dist, { recursive: true });
 await cp(path.join(arrel, "public"), dist, { recursive: true });
 // Els GPX també es publiquen, perquè les famílies els puguin baixar
 if (voltes.length) await cp(path.join(arrel, "data", "rutes"), path.join(dist, "rutes"), { recursive: true });
+if (rutesFeec.length) await cp(path.join(arrel, "data", "feec"), path.join(dist, "feec"), { recursive: true });
 
 // Els enllaços a altres webs s'obren en una pestanya nova
 const pestanyaNova = (html) => html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
-await writeFile(path.join(dist, "index.html"), pestanyaNova(inici(kids, voltes)), "utf8");
-if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanyaNova(recorreguts(kids, voltes)), "utf8");
-console.log(`Generades les pàgines a dist/ (${voltes.length ? "inici i recorreguts" : "inici"})`);
+const ambFeec = rutesFeec.length > 0;
+await writeFile(path.join(dist, "index.html"), pestanyaNova(inici(kids, voltes, ambFeec)), "utf8");
+if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanyaNova(recorreguts(kids, voltes, ambFeec)), "utf8");
+if (ambFeec) await writeFile(path.join(dist, "feec.html"), pestanyaNova(feec(kids, propostes, rutesFeec)), "utf8");
+console.log(`Generades les pàgines a dist/ (${["inici", voltes.length && "recorreguts", ambFeec && "propostes FEEC"].filter(Boolean).join(", ")})`);

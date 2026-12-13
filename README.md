@@ -9,9 +9,11 @@ Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 
 | `data/kids.json` | Tota la informació: data, hora, lloc, enllaços, horari, categories, consells i enllaços a les curses dels grans |
 | `esquemes/kids.schema.json` | Esquema de `kids.json`: l'editor suggereix els camps i marca els errors |
 | `data/rutes/` | Els GPX de les voltes, tal com es baixen de Wikiloc. També es publiquen, perquè es puguin baixar |
-| `src/plantilles.mjs` | L'HTML de les pàgines: l'inici i la dels recorreguts |
+| `data/feec.json`, `data/feec/` | Les propostes de recorregut per al circuit de la FEEC (pàgina `feec.html`) i els seus GPX, amb altituds |
+| `esquemes/feec.schema.json` | Esquema de `feec.json` |
+| `src/plantilles.mjs` | L'HTML de les pàgines: l'inici, la dels recorreguts i la de les propostes FEEC |
 | `src/rutes.mjs` | Llegeix els GPX: distància, desnivell i perfil |
-| `src/build.mjs` | Comprova les dades i genera `dist/index.html` i `dist/recorreguts.html` |
+| `src/build.mjs` | Comprova les dades i genera `dist/index.html`, `dist/recorreguts.html` i, si hi ha `data/feec.json`, `dist/feec.html` |
 | `src/input.css` | Tailwind amb els colors `sol` (groc), `mar` (turquesa), `gerd` (corall) i el verd `verdera` de la cursa |
 | `public/img/` | Logo de la cursa i de l'associació |
 
@@ -20,6 +22,7 @@ Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 
 El més fàcil és amb l'editor local (`C:\Codi\EditorExcursions`), botó **Kids**. Desa, prem **Comprovar la web** i publica-ho amb **Publicar**.
 
 - `recorreguts` són les voltes de la pàgina «Recorreguts»: mapa (OpenStreetMap, enquadrat a la volta), perfil i botó per baixar el GPX. Per canviar o afegir una volta, baixa el GPX de Wikiloc, desa'l a `data/rutes/` i posa'n el nom a `gpx` (per exemple `rutes/volta-llarga.gpx`). La distància i el perfil surten del GPX. El desnivell posa-l'hi a mà (`desnivell`, el que diu Wikiloc): calculat del GPX surt més alt.
+- `data/feec.json` fa la pàgina «Propostes per a la FEEC»: un mapa amb totes les rutes (cada una del color del dorsal de la FEEC, amb fletxes del sentit) i una fitxa per categoria amb les xifres, el perfil, el GPX i com queda respecte al que demana el reglament (`objectiu`: metres, pujada i marge en %). La distància, la pujada i el perfil surten del GPX, que ha de tenir altituds. Els GPX es preparen a `C:\Codi\feecKids` (carpeta `def\`). Si s'esborra `feec.json`, la pàgina, l'enllaç del menú i la targeta de l'inici desapareixen.
 - Les llistes buides (`categories`, `recorreguts`, `consells`) no surten a la web. Quan les ompliu, apareixen soles, i també al menú.
 - Si `inscripcions` és `null`, surt «Inscripcions aviat». Si `mapa` és `null`, no surt «Com arribar-hi».
 - El compte enrere («Falten N dies!») el calcula el navegador. Quan passa el dia, diu que aviat s'anunciarà la propera edició.

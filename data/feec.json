@@ -1,0 +1,16 @@
+{
+  "$schema": "../esquemes/feec.schema.json",
+  "titol": "Propostes per a la FEEC",
+  "text": [
+    "Ens han proposat que les curses infantils entrin al circuit de curses per muntanya de la Federació d'Entitats Excursionistes de Catalunya (FEEC). Aquests són els recorreguts que proposem per a cada categoria.",
+    "Totes surten i arriben a Mas Cusí i cap no fa anar i tornar pel mateix camí. Encara són propostes: poden canviar."
+  ],
+  "rutes": [
+    { "categoria": "Sub-6", "nom": "Minis", "gpx": "feec/sub6-minis.gpx", "text": "Surt per Can Muní fins al peu de la butllofa i torna a Mas Cusí pel camí de Sant Onofre.", "objectiu": { "metres": 750, "pujada": 20, "marge": 15 } },
+    { "categoria": "Sub-8", "nom": "Prebenjamí", "gpx": "feec/sub8-prebenjami.gpx", "text": "Surt per Can Muní, puja pel camí de Sant Onofre fins a dalt de la butllofa i baixa per la butllofa.", "objectiu": { "metres": 1500, "pujada": 50, "marge": 15 } },
+    { "categoria": "Sub-10", "nom": "Benjamí", "gpx": "feec/sub10-benjami.gpx", "text": "Surt per Can Muní, puja per l'Olivar d'en Muní i a tocar del dolmen dels Escalons fins a uns 245 m, i baixa per la butllofa.", "objectiu": { "metres": 2500, "pujada": 75, "marge": 15 } },
+    { "categoria": "Sub-12", "nom": "Aleví", "gpx": "feec/sub12-alevi.gpx", "text": "Com la del Sub-10, però més llarga: fa una volta per sota de la Febrosa abans de baixar per la butllofa.", "objectiu": { "metres": 3500, "pujada": 150, "marge": 20 } },
+    { "categoria": "Sub-14", "nom": "Infantil", "gpx": "feec/sub14-infantil.gpx", "text": "Surt per Can Muní i puja a la Febrosa (uns 340 m) pel recorregut del Trail. Torna pel camí de Sant Onofre i la butllofa.", "objectiu": { "metres": 5000, "pujada": 250, "marge": 20 } },
+    { "categoria": "Sub-16", "nom": "Cadet", "gpx": "feec/sub16-cadet.gpx", "text": "Comença com la del Sub-14: surt per Can Muní i puja a la Febrosa. Quan arriba al camí de Sant Onofre, en comptes de baixar, puja fins a Sant Onofre (uns 420 m) i baixa pel Pas Estret i el Carrer Ciutat." }
+  ]
+}

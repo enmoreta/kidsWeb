@@ -1,4 +1,5 @@
-// L'HTML de la web de les curses infantils: la pàgina d'inici, amb tota la informació, i la dels recorreguts.
+// L'HTML de la web de les curses infantils: la pàgina d'inici, amb tota la informació, la dels recorreguts
+// i la de les propostes per al circuit de la FEEC.
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -25,7 +26,7 @@ const muntanyes = `<svg class="absolute inset-x-0 bottom-0 h-40 w-full sm:h-56" 
   <path d="M0 220 L0 200 C 240 160, 480 230, 720 190 S 1200 160, 1440 200 L1440 220 Z" fill="#fffbf0" />
 </svg>`;
 
-export function inici(k, voltes = []) {
+export function inici(k, voltes = [], ambFeec = false) {
   const diaSetmana = data(k.dia, { weekday: "long" });
   const diaMes = data(k.dia, { day: "numeric", month: "long" });
   const titol = `${k.nom} ${k.dia.slice(0, 4)}`;
@@ -151,6 +152,17 @@ export function inici(k, voltes = []) {
   }
 
   ${
+    ambFeec
+      ? `<section>
+    <a href="feec.html" class="group flex items-center gap-4 rounded-3xl border-2 border-gerd-400/40 bg-gerd-100 p-6 transition hover:-translate-y-0.5 hover:border-gerd-500">
+      <span class="text-4xl" aria-hidden="true">🏔️</span>
+      <span><span class="block font-display text-2xl font-extrabold text-verdera-900">Propostes per a la FEEC</span><span class="text-lg text-verdera-800">Els recorreguts que proposem per entrar al circuit de curses de muntanya de la FEEC, un per categoria <span class="inline-block transition group-hover:translate-x-1">→</span></span></span>
+    </a>
+  </section>`
+      : ""
+  }
+
+  ${
     mapaIncrustat
       ? `<section>
     ${titolSeccio("on-es", "📍", "On és")}
@@ -206,12 +218,12 @@ export function inici(k, voltes = []) {
 })();
 </script>`;
 
-  return pagina(k, { titol, descripcio, cos, esInici: true });
+  return pagina(k, { titol, descripcio, cos, esInici: true, ambFeec });
 }
 
 // Capçalera, menú i peu, iguals a totes les pàgines.
 // A la pàgina d'inici els enllaços del menú van a l'apartat; a les altres, a l'apartat de l'inici.
-function pagina(k, { titol, descripcio, cos, esInici = false, capInicial = "" }) {
+function pagina(k, { titol, descripcio, cos, esInici = false, capInicial = "", ambFeec = false, actual = "" }) {
   const inici = esInici ? "" : "index.html";
   const enllac = (href, text, mida) => `<a href="${href}" class="hidden rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60 ${mida}">${text}</a>`;
   return `<!DOCTYPE html>
@@ -242,7 +254,8 @@ ${capInicial}<link rel="stylesheet" href="css/site.css">
     <nav class="ml-auto flex items-center gap-1 text-sm font-bold" aria-label="Principal">
       ${k.horari?.length ? enllac(`${inici}#horari`, "Horari", "sm:block") : ""}
       ${k.categories?.length ? enllac(`${inici}#categories`, "Categories", "sm:block") : ""}
-      ${k.recorreguts?.length ? `<a href="recorreguts.html" class="rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60${esInici ? "" : " bg-white/70"}">Recorreguts</a>` : ""}
+      ${k.recorreguts?.length ? `<a href="recorreguts.html" class="rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60${actual === "recorreguts" ? " bg-white/70" : ""}">Recorreguts</a>` : ""}
+      ${ambFeec ? `<a href="feec.html" class="rounded-full px-3 py-2 text-verdera-800 hover:bg-white/60${actual === "feec" ? " bg-white/70" : ""}">FEEC</a>` : ""}
       ${k.coordenades ? enllac(`${inici}#on-es`, "On és", "md:block") : ""}
       ${k.inscripcions ? `<a href="${esc(k.inscripcions)}" class="rounded-full bg-gerd-500 px-4 py-2 text-white hover:bg-gerd-600">Inscripcions</a>` : ""}
     </nav>
@@ -272,7 +285,7 @@ ${cos}
 
 // Perfil d'altitud d'una volta. Les tres voltes fan servir la mateixa escala d'altitud,
 // perquè es vegi quina puja més; l'eix de la distància és el de cada volta.
-function perfilSvg(v, altMin, altMax) {
+function perfilSvg(v, altMin, altMax, color = "#e11d74", farciment = "#fcdc4d") {
   const W = 600, H = 190, esq = 44, dre = 10, dalt = 12, baix = 26;
   const x = (m) => esq + (m / v.metres) * (W - esq - dre);
   const y = (e) => dalt + (1 - (e - altMin) / (altMax - altMin)) * (H - dalt - baix);
@@ -285,17 +298,17 @@ function perfilSvg(v, altMin, altMax) {
   const dists = [];
   for (let m = 0; m <= v.metres; m += pasDist) dists.push(m);
   const etiquetaDist = (m) => (v.metres > 2000 ? `${(m / 1000).toLocaleString("ca")} km` : `${m} m`);
-  return `<svg viewBox="0 0 ${W} ${H}" class="h-auto w-full" role="img" aria-label="Perfil d'altitud de la ${esc(v.nom.toLowerCase())}: de ${Math.round(v.min)} a ${Math.round(v.max)} metres">
+  return `<svg viewBox="0 0 ${W} ${H}" class="h-auto w-full" role="img" aria-label="Perfil d'altitud de ${esc(v.categoria ? "la ruta " + v.categoria : "la " + v.nom.toLowerCase())}: de ${Math.round(v.min)} a ${Math.round(v.max)} metres">
     ${alts.map((e) => `<line x1="${esq}" x2="${W - dre}" y1="${y(e).toFixed(1)}" y2="${y(e).toFixed(1)}" stroke="#0f766e" stroke-opacity=".15" /><text x="${esq - 6}" y="${(y(e) + 4).toFixed(1)}" text-anchor="end" font-size="12" fill="#14532d">${e} m</text>`).join("\n    ")}
-    <path d="${area}" fill="#fcdc4d" fill-opacity=".55" />
-    <path d="${linia}" fill="none" stroke="#e11d74" stroke-width="3" stroke-linejoin="round" />
+    <path d="${area}" fill="${farciment}" fill-opacity=".55" />
+    <path d="${linia}" fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round" />
     ${dists.map((m) => `<text x="${x(m).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="12" fill="#14532d">${etiquetaDist(m)}</text>`).join("\n    ")}
   </svg>`;
 }
 
 const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-export function recorreguts(k, voltes) {
+export function recorreguts(k, voltes, ambFeec = false) {
   const titol = `Recorreguts · ${k.nom} ${k.dia.slice(0, 4)}`;
   const descripcio = `Mapa i perfil de les voltes de les curses infantils: ${voltes.map((v) => `${v.nom.toLowerCase()} (${km(v.metres)})`).join(", ")}.`;
   // Una mica de marge per dalt i per baix, perquè el perfil no toqui les vores
@@ -356,5 +369,129 @@ document.querySelectorAll(".mapa").forEach((el) => {
 </script>`;
 
   const leaflet = `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">\n`;
-  return pagina(k, { titol, descripcio, cos, capInicial: leaflet });
+  return pagina(k, { titol, descripcio, cos, capInicial: leaflet, ambFeec, actual: "recorreguts" });
+}
+
+// Color del dorsal de cada categoria, segons el reglament de la FEEC (el Sub-16 no en té: lila)
+const colorDorsal = (categoria) => ({ "Sub-6": "#eab308", "Sub-8": "#f97316", "Sub-10": "#16a34a", "Sub-12": "#2563eb", "Sub-14": "#dc2626" })[categoria] ?? "#7c3aed";
+
+// Com queda una xifra respecte a l'objectiu de la FEEC: dins del marge o quant se'n passa
+function comparar(valor, objectiu, marge, unitat) {
+  const min = objectiu * (1 - marge / 100), max = objectiu * (1 + marge / 100);
+  // Les diferències petites, en metres (millor «30 m» que «0,03 km»)
+  const xifra = (x) => (unitat === "km" && x >= 1000 ? km(x) : `${Math.round(x / (unitat === "km" ? 10 : 1)) * (unitat === "km" ? 10 : 1)} m`);
+  if (valor < min) return { ok: false, text: `${xifra(min - valor)} per sota del mínim` };
+  if (valor > max) return { ok: false, text: `${xifra(valor - max)} per sobre del màxim` };
+  return { ok: true, text: "dins del marge" };
+}
+
+export function feec(k, f, rutes) {
+  const titol = `${f.titol} · ${k.nom}`;
+  const descripcio = `Recorreguts proposats per al circuit de curses de muntanya de la FEEC: ${rutes.map((r) => `${r.categoria} (${km(r.metres)})`).join(", ")}.`;
+
+  const targeta = (r) => {
+    const color = colorDorsal(r.categoria);
+    const o = r.objectiu;
+    const dist = o && comparar(r.metres, o.metres, o.marge, "km");
+    const puja = o && comparar(r.pujada, o.pujada, o.marge, "m");
+    const marca = (c) => (c.ok ? "✅" : "⚠️");
+    // Escala del perfil per a cada ruta, amb un mínim de 50 m perquè les planeres no semblin muntanyes
+    const altMin = Math.floor((r.min - 5) / 25) * 25, altMax = Math.max(altMin + 50, Math.ceil((r.max + 5) / 25) * 25);
+    return `<article id="${slug(r.categoria)}" class="scroll-mt-24 rounded-3xl border-2 border-verdera-100 bg-white p-6 shadow-sm" style="border-top: 8px solid ${color}">
+    <h2 class="flex items-center gap-3 font-display text-3xl font-extrabold text-verdera-900"><span class="inline-block size-5 rounded-full" style="background:${color}" aria-hidden="true"></span>${esc(r.categoria)}${r.nom ? ` <span class="text-xl font-bold text-verdera-600">${esc(r.nom)}</span>` : ""}</h2>
+    ${r.text ? `<p class="mt-3 text-lg text-verdera-800">${esc(r.text)}</p>` : ""}
+    <dl class="mt-4 grid grid-cols-3 gap-2 text-center">
+      <div class="rounded-2xl bg-crema p-2"><dt class="text-xs font-bold uppercase text-verdera-600">📏 Distància</dt><dd class="font-display text-lg font-extrabold text-verdera-900">${esc(km(r.metres))}</dd></div>
+      <div class="rounded-2xl bg-crema p-2"><dt class="text-xs font-bold uppercase text-verdera-600">⛰️ Puja</dt><dd class="font-display text-lg font-extrabold text-verdera-900">${esc(r.pujada)} m</dd></div>
+      <div class="rounded-2xl bg-crema p-2"><dt class="text-xs font-bold uppercase text-verdera-600">🔝 Altura màx.</dt><dd class="font-display text-lg font-extrabold text-verdera-900">${Math.round(r.max)} m</dd></div>
+    </dl>
+    ${
+      o
+        ? `<div class="mt-4 rounded-2xl border-2 border-dashed border-verdera-100 p-3 text-verdera-800">
+      <p class="font-bold">Què demana la FEEC: ${esc(km(o.metres))} i +${esc(o.pujada)} m (±${esc(o.marge)} %)</p>
+      <p class="mt-1">${marca(dist)} Distància: ${esc(dist.text)}</p>
+      <p>${marca(puja)} Pujada: ${esc(puja.text)}</p>
+    </div>`
+        : `<p class="mt-4 rounded-2xl border-2 border-dashed border-verdera-100 p-3 text-verdera-800">El reglament de les escoles de curses de la FEEC no inclou aquesta categoria.</p>`
+    }
+    <div class="mt-4 rounded-2xl bg-crema p-3">
+      <p class="mb-1 text-sm font-bold text-verdera-700">Perfil</p>
+      ${perfilSvg(r, altMin, altMax, color, color)}
+    </div>
+    <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 font-bold text-mar-700">
+      <button type="button" data-veure="${esc(r.categoria)}" class="hover:underline">🗺️ Veure-la al mapa</button>
+      <a href="${esc(r.gpx)}" download class="hover:underline">⬇️ Baixa el GPX</a>
+    </div>
+  </article>`;
+  };
+
+  const cos = `
+<section class="bg-sol-300 pb-10 pt-10">
+  <div class="mx-auto max-w-5xl px-4">
+    <a href="index.html" class="font-bold text-verdera-800 hover:underline">← Tornar a l'inici</a>
+    <h1 class="mt-3 font-display text-5xl font-extrabold text-verdera-900 sm:text-6xl">🏔️ ${esc(f.titol)}</h1>
+    <div class="mt-3 max-w-3xl space-y-3 text-xl font-semibold text-verdera-800">
+      ${(f.text ?? []).map((p) => `<p>${esc(p)}</p>`).join("\n      ")}
+    </div>
+  </div>
+</section>
+
+<div class="mx-auto mt-10 max-w-5xl space-y-10 px-4">
+  <section aria-label="Mapa de totes les rutes">
+    <div class="flex flex-wrap gap-2" role="group" aria-label="Quina ruta es veu al mapa">
+      <button type="button" data-veure="totes" aria-pressed="true" class="rounded-full border-2 border-verdera-900 bg-white px-4 py-2 font-bold text-verdera-900 shadow-sm aria-pressed:bg-verdera-900 aria-pressed:text-white">Totes</button>
+      ${rutes.map((r) => `<button type="button" data-veure="${esc(r.categoria)}" aria-pressed="false" class="flex items-center gap-2 rounded-full border-2 border-verdera-100 bg-white px-4 py-2 font-bold text-verdera-900 shadow-sm aria-pressed:border-verdera-900 aria-pressed:bg-verdera-900 aria-pressed:text-white"><span class="inline-block size-3 rounded-full" style="background:${colorDorsal(r.categoria)}" aria-hidden="true"></span>${esc(r.categoria)}</button>`).join("\n      ")}
+    </div>
+    <div id="mapa-feec" class="mt-4 h-[30rem] overflow-hidden rounded-3xl border-4 border-mar-200 bg-white shadow-md lg:h-[36rem]" role="img" aria-label="Mapa amb les rutes proposades, cadascuna del color del dorsal de la seva categoria"></div>
+    <p class="mt-3 text-verdera-700">Cada ruta va del color del dorsal de la seva categoria, amb fletxes que indiquen el sentit de la marxa. El punt verd és la sortida i l'arribada, a ${esc(k.lloc)}. La pujada és aproximada: està calculada amb traces de GPS i pot variar una mica segons l'aparell.</p>
+  </section>
+
+  <div class="grid gap-6 lg:grid-cols-2">
+    ${rutes.map(targeta).join("\n    ")}
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(() => {
+  const rutes = ${JSON.stringify(rutes.map((r) => ({ categoria: r.categoria, color: colorDorsal(r.categoria), tracat: r.traçat })))};
+  const mapa = L.map("mapa-feec", { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' }).addTo(mapa);
+
+  // Fletxes del sentit de la marxa, cada ~250 m (la primera a 100 m de la sortida)
+  const metres = (a, b) => { const f1 = a[0] * Math.PI / 180, f2 = b[0] * Math.PI / 180, df = f2 - f1, dl = (b[1] - a[1]) * Math.PI / 180; return 12742000 * Math.asin(Math.sqrt(Math.sin(df / 2) ** 2 + Math.cos(f1) * Math.cos(f2) * Math.sin(dl / 2) ** 2)); };
+  const fletxes = (tracat, color) => {
+    const res = []; let fins = 100, ac = 0;
+    for (let i = 1; i < tracat.length; i++) {
+      const a = tracat[i - 1], b = tracat[i], d = metres(a, b);
+      while (d > 0 && ac + d >= fins) {
+        const t = (fins - ac) / d, p = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+        const rumb = Math.atan2((b[1] - a[1]) * Math.cos(a[0] * Math.PI / 180), b[0] - a[0]) * 180 / Math.PI;
+        res.push(L.marker(p, { interactive: false, keyboard: false, icon: L.divIcon({ className: "", iconSize: [18, 18], html: '<div style="font-size:16px;line-height:18px;text-align:center;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff;color:' + color + ';transform:rotate(' + (rumb - 90).toFixed(0) + 'deg)">➤</div>' }) }));
+        fins += 250;
+      }
+      ac += d;
+    }
+    return res;
+  };
+  for (const r of rutes) r.capa = L.featureGroup([L.polyline(r.tracat, { color: r.color, weight: 5, opacity: 0.9 }).bindTooltip(r.categoria), ...fletxes(r.tracat, r.color)]);
+  L.circleMarker(rutes[0].tracat[0], { radius: 9, color: "#fff", weight: 3, fillColor: "#0f766e", fillOpacity: 1 }).addTo(mapa).bindTooltip("Sortida i arribada");
+
+  const botons = document.querySelectorAll("[role=group] [data-veure]");
+  function veure(quina) {
+    const visibles = rutes.filter((r) => quina === "totes" || r.categoria === quina);
+    for (const r of rutes) visibles.includes(r) ? r.capa.addTo(mapa) : r.capa.remove();
+    botons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.veure === quina)));
+    mapa.fitBounds(L.featureGroup(visibles.map((r) => r.capa)).getBounds(), { padding: [30, 30] });
+  }
+  document.querySelectorAll("[data-veure]").forEach((b) => b.addEventListener("click", () => {
+    veure(b.dataset.veure);
+    if (!b.closest("[role=group]")) document.getElementById("mapa-feec").scrollIntoView({ behavior: "smooth", block: "center" });
+  }));
+  veure("totes");
+})();
+</script>`;
+
+  const leaflet = `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">\n`;
+  return pagina(k, { titol, descripcio, cos, capInicial: leaflet, ambFeec: true, actual: "feec" });
 }
