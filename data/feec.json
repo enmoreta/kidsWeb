@@ -30,13 +30,41 @@
   },
   "rutes": [
     {
-      "categoria": "Sub-6",
-      "nom": "Minis",
-      "gpx": "feec/sub6-minis.gpx",
-      "text": "Surt per Can Muní fins al peu de la butllofa i torna a Mas Cusí pel camí de Sant Onofre.",
+      "categoria": "Sub-16",
+      "nom": "Cadet",
+      "gpx": "feec/sub16-cadet.gpx",
+      "text": "Comença com la del Sub-14: surt per Can Muní i puja a la Febrosa. Quan arriba al camí de Sant Onofre, en comptes de baixar, puja fins a Sant Onofre (uns 420 m) i baixa pel Pas Estret i el Carrer Ciutat."
+    },
+    {
+      "categoria": "Sub-14",
+      "nom": "Infantil",
+      "gpx": "feec/sub14-infantil.gpx",
+      "text": "Surt per Can Muní i puja a la Febrosa (uns 340 m) pel recorregut del Trail. Torna pel camí de Sant Onofre i la butllofa.",
       "objectiu": {
-        "metres": 750,
-        "pujada": 20,
+        "metres": 5000,
+        "pujada": 250,
+        "marge": 20
+      }
+    },
+    {
+      "categoria": "Sub-12",
+      "nom": "Aleví",
+      "gpx": "feec/sub12-alevi.gpx",
+      "text": "Com la del Sub-10, però més llarga: fa una volta per sota de la Febrosa abans de baixar per la butllofa.",
+      "objectiu": {
+        "metres": 3500,
+        "pujada": 150,
+        "marge": 20
+      }
+    },
+    {
+      "categoria": "Sub-10",
+      "nom": "Benjamí",
+      "gpx": "feec/sub10-benjami.gpx",
+      "text": "Surt per Can Muní, puja per l'Olivar d'en Muní i a tocar del dolmen dels Escalons fins a uns 245 m, i baixa per la butllofa.",
+      "objectiu": {
+        "metres": 2500,
+        "pujada": 75,
         "marge": 15
       }
     },
@@ -52,43 +80,15 @@
       }
     },
     {
-      "categoria": "Sub-10",
-      "nom": "Benjamí",
-      "gpx": "feec/sub10-benjami.gpx",
-      "text": "Surt per Can Muní, puja per l'Olivar d'en Muní i a tocar del dolmen dels Escalons fins a uns 245 m, i baixa per la butllofa.",
+      "categoria": "Sub-6",
+      "nom": "Minis",
+      "gpx": "feec/sub6-minis.gpx",
+      "text": "Surt per Can Muní fins al peu de la butllofa i torna a Mas Cusí pel camí de Sant Onofre.",
       "objectiu": {
-        "metres": 2500,
-        "pujada": 75,
+        "metres": 750,
+        "pujada": 20,
         "marge": 15
       }
-    },
-    {
-      "categoria": "Sub-12",
-      "nom": "Aleví",
-      "gpx": "feec/sub12-alevi.gpx",
-      "text": "Com la del Sub-10, però més llarga: fa una volta per sota de la Febrosa abans de baixar per la butllofa.",
-      "objectiu": {
-        "metres": 3500,
-        "pujada": 150,
-        "marge": 20
-      }
-    },
-    {
-      "categoria": "Sub-14",
-      "nom": "Infantil",
-      "gpx": "feec/sub14-infantil.gpx",
-      "text": "Surt per Can Muní i puja a la Febrosa (uns 340 m) pel recorregut del Trail. Torna pel camí de Sant Onofre i la butllofa.",
-      "objectiu": {
-        "metres": 5000,
-        "pujada": 250,
-        "marge": 20
-      }
-    },
-    {
-      "categoria": "Sub-16",
-      "nom": "Cadet",
-      "gpx": "feec/sub16-cadet.gpx",
-      "text": "Comença com la del Sub-14: surt per Can Muní i puja a la Febrosa. Quan arriba al camí de Sant Onofre, en comptes de baixar, puja fins a Sant Onofre (uns 420 m) i baixa pel Pas Estret i el Carrer Ciutat."
     }
   ]
 }
