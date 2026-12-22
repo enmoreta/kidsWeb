@@ -1,6 +1,6 @@
 # Balcó de l'Empordà Kids — web de les curses infantils
 
-Web d'una sola pàgina amb tota la informació de les curses infantils, amb colors més alegres que la de la cursa. Es publica des del repositori `enmoreta/kidsWeb` (https://enmoreta.github.io/kidsWeb/) i anirà a `kids.balcoemporda.cat`.
+Web d'una sola pàgina amb tota la informació de les curses infantils, amb colors més alegres que la de la cursa. Es publica des del repositori `enmoreta/kidsWeb` i és a https://kids.balcoemporda.cat/.
 
 Mateixes eines que les altres dues webs: un petit generador en Node, Tailwind 4 i GitHub Pages.
 
@@ -42,15 +42,7 @@ La pàgina es pot provar a http://localhost:5182 (la cursa fa servir el 5180 i l
 
 ## Domini
 
-Quan hi hagi `balcoemporda.cat`, al registrador s'afegeix un registre més:
-
-| Nom | Tipus | Valor |
-| --- | --- | --- |
-| `kids` | CNAME | `enmoreta.github.io` |
-
-I en aquest repositori, a **Settings › Pages › Custom domain**: `kids.balcoemporda.cat`. Quan la comprovació surti en verd, marca **Enforce HTTPS**.
-
-Després cal canviar els enllaços a les altres webs pels del domini: el peu de `src/plantilles.mjs` i `mesGrans` a `data/kids.json`. A la web de la cursa també es pot posar un enllaç cap a aquesta.
+Aquesta web és a `kids.balcoemporda.cat`, un subdomini del domini de l'associació. Els registres DNS i la configuració de les tres webs són al README de la pàgina de l'associació (`C:\Codi\BalcoEmporda`). L'adreça antiga (`enmoreta.github.io/kidsWeb/`) es redirigeix sola al domini.
 
 ## Pendent de revisar amb la junta
 

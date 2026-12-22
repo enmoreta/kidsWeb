@@ -237,7 +237,7 @@ function pagina(k, { titol, descripcio, cos, esInici = false, capInicial = "", a
 <meta property="og:description" content="${esc(descripcio)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
-<meta property="og:image" content="img/logo-cursa.svg">
+<meta property="og:image" content="https://kids.balcoemporda.cat/img/logo-cursa.svg">
 <meta name="theme-color" content="#fcdc4d">
 <link rel="icon" href="img/logo-cursa.svg" type="image/svg+xml">
 ${capInicial}<link rel="stylesheet" href="css/site.css">
@@ -268,12 +268,12 @@ ${cos}
 
 <footer class="mt-24 bg-verdera-900 text-verdera-100">
   <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center">
-    <a href="https://enmoreta.github.io/assWeb/" class="flex items-center gap-4 hover:text-white">
+    <a href="https://balcoemporda.cat/" class="flex items-center gap-4 hover:text-white">
       <img src="img/logo-aebe.png" alt="" class="size-14 shrink-0">
       <span class="text-sm">Organitza<span class="block font-display text-lg font-bold text-white">Associació Excursionista Balcó de l'Empordà</span></span>
     </a>
     <div class="flex flex-col gap-1 text-sm sm:ml-auto sm:text-right">
-      <a href="https://enmoreta.github.io/raceWeb/" class="font-semibold text-sol-300 hover:text-white">Web de la cursa →</a>
+      <a href="https://trail.balcoemporda.cat/" class="font-semibold text-sol-300 hover:text-white">Web de la cursa →</a>
       <span class="text-verdera-300">© ${new Date().getFullYear()}</span>
     </div>
   </div>

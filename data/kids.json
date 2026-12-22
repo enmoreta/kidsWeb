@@ -56,7 +56,7 @@
   ],
   "consells": [],
   "mesGrans": [
-    { "nom": "Mini", "text": "Per al jovent de 12 a 17 anys: 7 km i 450 m de desnivell, el diumenge.", "url": "https://enmoreta.github.io/raceWeb/mini.html" },
-    { "nom": "Trail, Exprés i Marxa", "text": "Les curses dels grans, el diumenge a la Font Mallola.", "url": "https://enmoreta.github.io/raceWeb/" }
+    { "nom": "Mini", "text": "Per al jovent de 12 a 17 anys: 7 km i 450 m de desnivell, el diumenge.", "url": "https://trail.balcoemporda.cat/mini.html" },
+    { "nom": "Trail, Exprés i Marxa", "text": "Les curses dels grans, el diumenge a la Font Mallola.", "url": "https://trail.balcoemporda.cat/" }
   ]
 }
