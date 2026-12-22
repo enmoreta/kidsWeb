@@ -40,6 +40,14 @@ cd C:\Codi\KidsBalcoEmporda; npm run dev
 
 La pàgina es pot provar a http://localhost:5182 (la cursa fa servir el 5180 i l'associació el 5181).
 
+## Imatge per compartir
+
+La imatge que surt en compartir la web (WhatsApp, Facebook…) és `public/img/compartir.png` (1200×630). No porta cap data, perquè serveixi per a totes les edicions. Per canviar-la, edita `eines/compartir.html` i torna-la a generar:
+
+```powershell
+& "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --hide-scrollbars --user-data-dir="$env:TEMP\edge-og" --window-size=1200,630 --force-device-scale-factor=1 --screenshot="C:\Codi\KidsBalcoEmporda\public\img\compartir.png" "file:///C:/Codi/KidsBalcoEmporda/eines/compartir.html"
+```
+
 ## Domini
 
 Aquesta web és a `kids.balcoemporda.cat`, un subdomini del domini de l'associació. Els registres DNS i la configuració de les tres webs són al README de la pàgina de l'associació (`C:\Codi\BalcoEmporda`). L'adreça antiga (`enmoreta.github.io/kidsWeb/`) es redirigeix sola al domini.

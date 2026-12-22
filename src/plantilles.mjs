@@ -237,7 +237,10 @@ function pagina(k, { titol, descripcio, cos, esInici = false, capInicial = "", a
 <meta property="og:description" content="${esc(descripcio)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
-<meta property="og:image" content="https://kids.balcoemporda.cat/img/logo-cursa.svg">
+<meta property="og:image" content="https://kids.balcoemporda.cat/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fcdc4d">
 <link rel="icon" href="img/logo-cursa.svg" type="image/svg+xml">
 ${capInicial}<link rel="stylesheet" href="css/site.css">
