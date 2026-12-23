@@ -1,6 +1,11 @@
 // L'HTML de la web de les curses infantils: la pàgina d'inici, amb tota la informació, la dels recorreguts
 // i la de les propostes per al circuit de la FEEC.
 
+// Comptador de visites (balcoemporda.goatcounter.com), compartit per les tres webs: per això el camí inclou el domini.
+// No fa servir galetes i no compta les visites a localhost.
+const comptador = `<script>window.goatcounter = { path: () => location.host + location.pathname.replace(/index\\.html$/, "") };</script>
+<script data-goatcounter="https://balcoemporda.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`;
+
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 // A migdia, perquè el fus horari no canviï el dia
@@ -244,6 +249,7 @@ function pagina(k, { titol, descripcio, cos, esInici = false, capInicial = "", a
 <meta name="theme-color" content="#fcdc4d">
 <link rel="icon" href="img/logo-cursa.svg" type="image/svg+xml">
 ${capInicial}<link rel="stylesheet" href="css/site.css">
+${comptador}
 </head>
 <body class="flex min-h-screen flex-col bg-crema text-verdera-950 antialiased">
 <a href="#contingut" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2">Salta al contingut</a>
@@ -278,6 +284,7 @@ ${cos}
     <div class="flex flex-col gap-1 text-sm sm:ml-auto sm:text-right">
       <a href="https://trail.balcoemporda.cat/" class="font-semibold text-sol-300 hover:text-white">Web de la cursa →</a>
       <span class="text-verdera-300">© ${new Date().getFullYear()}</span>
+      <span class="text-xs text-verdera-300">Comptem les visites de manera anònima, sense galetes.</span>
     </div>
   </div>
 </footer>
