@@ -77,4 +77,12 @@ if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanya
 if (ambFeec) await writeFile(path.join(dist, "feec.html"), pestanyaNova(feec(kids, propostes, rutesFeec)), "utf8");
 // Sense pestanyaNova: no té cap enllaç
 if (ambFeec && propostes.proposta) await writeFile(path.join(dist, "proposta-feec.html"), propostaFeec(kids, propostes, rutesFeec), "utf8");
+
+// Per als cercadors: sitemap.xml amb les pàgines públiques i robots.txt, que diu on és
+// Les propostes per a la FEEC no hi surten mentre no siguin al menú, i proposta-feec.html no hi surt mai
+const web = "https://kids.balcoemporda.cat/";
+const mapa = ["index.html", voltes.length && "recorreguts.html", feecAlMenu && "feec.html"].filter(Boolean).map((p) => `  <url><loc>${web}${p === "index.html" ? "" : p}</loc></url>`).join("\n");
+await writeFile(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${mapa}\n</urlset>\n`, "utf8");
+await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${web}sitemap.xml\n`, "utf8");
+
 console.log(`Generades les pàgines a dist/ (${["inici", voltes.length && "recorreguts", ambFeec && "propostes FEEC", ambFeec && propostes.proposta && "proposta FEEC sense enllaços"].filter(Boolean).join(", ")})`);
