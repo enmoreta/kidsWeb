@@ -6,7 +6,7 @@ import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { existsSync } from "node:fs";
-import { inici, recorreguts, feec, propostaFeec } from "./plantilles.mjs";
+import { inici, recorreguts, feec, propostaFeec, noTrobada } from "./plantilles.mjs";
 import { llegirGpx, analitzar } from "./rutes.mjs";
 
 const arrel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -77,6 +77,10 @@ if (voltes.length) await writeFile(path.join(dist, "recorreguts.html"), pestanya
 if (ambFeec) await writeFile(path.join(dist, "feec.html"), pestanyaNova(feec(kids, propostes, rutesFeec)), "utf8");
 // Sense pestanyaNova: no té cap enllaç
 if (ambFeec && propostes.proposta) await writeFile(path.join(dist, "proposta-feec.html"), propostaFeec(kids, propostes, rutesFeec), "utf8");
+
+// GitHub Pages ensenya 404.html a qualsevol adreça que no existeix, també dins de carpetes (/una/altra): cal que els enllaços i les imatges surtin de l'arrel
+const desDeLArrel = (html) => html.replace(/ (href|src)="(?!https?:|mailto:|#|\/)/g, ' $1="/');
+await writeFile(path.join(dist, "404.html"), pestanyaNova(desDeLArrel(noTrobada(kids, voltes, feecAlMenu))), "utf8");
 
 // Per als cercadors: sitemap.xml amb les pàgines públiques i robots.txt, que diu on és
 // Les propostes per a la FEEC no hi surten mentre no siguin al menú, i proposta-feec.html no hi surt mai

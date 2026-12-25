@@ -551,3 +551,21 @@ ${cosFeec(k, f, rutes, true)}
 </html>
 `;
 }
+
+// Pàgina per a les adreces que no existeixen
+export function noTrobada(k, voltes = [], ambFeec = false) {
+  const cos = `
+<section class="relative overflow-hidden bg-sol-300 pb-52 pt-14 text-center sm:pb-72 sm:pt-20">
+  <div class="relative mx-auto max-w-2xl px-4">
+    <p class="text-7xl" aria-hidden="true">🧭</p>
+    <h1 class="mt-4 font-display text-5xl font-extrabold text-verdera-900 sm:text-6xl">Ui, ens hem perdut!</h1>
+    <p class="mt-4 text-xl font-semibold text-verdera-800">Aquesta pàgina no existeix. Girem cua i tornem a la sortida?</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="index.html" class="rounded-full bg-gerd-500 px-6 py-3 font-bold text-white hover:bg-gerd-600">Torna a l'inici</a>
+      ${voltes.length ? `<a href="recorreguts.html" class="rounded-full bg-white px-6 py-3 font-bold text-verdera-900 hover:bg-white/70">Recorreguts</a>` : ""}
+    </div>
+  </div>
+  ${muntanyes}
+</section>`;
+  return pagina(k, { titol: `Pàgina no trobada · ${k.nom}`, descripcio: "Aquesta pàgina no existeix.", cos, ambFeec });
+}
